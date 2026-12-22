@@ -1,26 +1,41 @@
 {
-  "updated_at": "2026-12-22T15:22:08.948608+00:00",
+  "updated_at": "2026-12-22T20:55:46.936827+00:00",
   "us_gainers": [
     {
       "symbol": "MP",
       "name": "MP Materials Corp.",
-      "price": 41.31,
-      "change_pct": 15.31,
-      "change": 5.48,
-      "volume": 9751759,
+      "price": 40.78,
+      "change_pct": 13.83,
+      "change": 4.95,
+      "volume": 31631873,
       "name_zh": "",
       "spark": [
         38.285,
-        39.4,
-        39.25,
         39.035,
-        38.87,
-        40.0293,
         39.95,
-        40.9304,
-        41.2,
         41.5472,
-        41.38
+        40.54,
+        40.72,
+        39.915,
+        39.898,
+        40.135,
+        39.68,
+        39.77,
+        39.9,
+        40.219,
+        40.39,
+        40.235,
+        40.575,
+        40.79,
+        41.3712,
+        41.77,
+        42.15,
+        42.03,
+        41.54,
+        41.12,
+        40.755,
+        40.85,
+        40.7633
       ],
       "news": [
         {
@@ -29,164 +44,234 @@
           "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaFhuSUdqYzJUMnZqc1lHSnkyRkVKdHN6MlQ4V1MzejhIS2lHRlpsYUljb3lRU2pwSXBXRDg0dklkdkJxOXBETUhqb0s4Yjh1Q2hDT0dkUHMwYUVPUXJVVW92UTd4YWYyNkswTFZJdjhXRVFwU2p6SHdQRUxmd2FQM3p3Y1FMSlpmM2dDN3JBUVNDNGVxNjZISk9qOUo5aUVtakFINEtrNW56dDRLZTlVYy1hODVhUjBVVjdTQnBsRl9hZmxwSWtCelVLbDVEb1VmTkQ1djczT1Y4VUEzdGU2QW9ueFhiNHhIUTdPT2Q5T3BxS1V4dUE?oc=5"
         },
         {
-          "title": "MP Materials Jumps On China’s Mineral Curbs, Then Fades - Yahoo Finance",
+          "title": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTV9yYmh2NE4zVWt0em5lSmNxcXR5Z1o2dHVodFFVTFlGVnRKNGcwV0dlSG51cGUzVGM4b2QxUGo3YS1NM3c2dTJieHdHZWJRYU1PWWgtc0p5SHdPQ0ZFOTVvNWpPdkJiRllkb2lZUkZuOHQ1SnBTNlJkYlIydXVDRmI5VVFHWnJ0d1dTYVd3WU1fWjRiYU5JMTdJbmUwdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnk1cmswdF9CdjhUeDlQZmtWUGRjVEdLbzE5TS1uRkR6Vm8tSWI1RkwxZmd1R3Q2TkluX2lOZjM0bFUtWUdmQzhxMVJpOWQ5NUdKWVV3elZtS2pOY0xSbkhsdmltUTJGbEd3a1gtaFU5d2lOZXdMdmR6cnloaDUyaG1DOW01ai0yUUhfU0twMjU1Q0pXUUZvNm5ncEdoQ283SF9jUTJ5Y3NLTGRPcS1HbG5scmV1dEpSVF91N2kzUE45VG5uZE5MNC1rUWd0aUFzMGRj?oc=5"
         },
         {
-          "title": "2 Rare Earth Mining Stocks Rallying Today - Schaeffer's Investment Research",
+          "title": "How Congress’s Chip Bill Is Moving Rare Earth Stocks - Barron's",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmc1aGR6c2NQOEs4X1U1SktCVExaQldRSFA3aXI1c0lpSXZzMkgzTWRyYkNOcmY2blVpd0E2czVFd0V1Nnp1b3V0RUkwVWlLNDR0am5JUTlNSk9oU2oyalhmQUM1Tjk4WHhHOGp4THdMcFFHRjNoWGdwOFZzZFN1OVhDVnppWjQyOTkyNG5aczZpdE9Rc0hkb2ZDaWloZU1iSkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWFEYjNWNGJDcmM0SU9BVEE4ektWTFhVSVg4TnBpYnFoSzltM0lxbnhyNzJkZVV6OG0wZ05waXFuaVZRNF9RUTM1T0tYQzkyTHBCakxrVTVxR2ZDX1RZQm80d0RRRDNtZHYtY2g0eURNY1Q3OFctZVZyOENHR19ORno5WFlIM0poOWg3RnJHRGlOYXY3TkVDdlNVNGVoQ2licXc?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "DAO",
+      "name": "Youdao, Inc.",
+      "price": 17.98,
+      "change_pct": 10.27,
+      "change": 1.68,
+      "volume": 146726,
+      "name_zh": "",
+      "spark": [
+        16.42,
+        16.96,
+        17.2,
+        17.19,
+        17.15,
+        17.14,
+        17.13,
+        17.25,
+        17.255,
+        17.28,
+        17.28,
+        17.28,
+        17.43,
+        17.43,
+        17.46,
+        17.45,
+        17.46,
+        17.45,
+        17.49,
+        17.42,
+        17.5,
+        17.46,
+        17.69,
+        17.72,
+        17.78,
+        17.85,
+        17.92,
+        17.91,
+        17.97,
+        18.15,
+        18.17,
+        18.37,
+        18.24,
+        18.125,
+        17.985
+      ],
+      "news": [
+        {
+          "title": "Youdao, Inc. American Depositary Shares, each representing one Class A Ordinary Share (DAO) Stock Price and Data - Business Insider",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uUWlHbUJuRHlKcVRfRC01V3oyNnFlazJ1X2tjNmZ5ZDZkUFBid1hTbE8wUU44N2p0S0EzVFA4ejRpUWx1b2d6bzNIUDN0SDdTUkVoQkEzd0JlZXFGWmYwNEVMVUtmSkk?oc=5"
+        },
+        {
+          "title": "Youdao (DAO) IPO date: Oct 25, 2019 - Quantisnow",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PSC1JdTdZanRSdkI2UWxDdVJLVWVQZ3EtMktreGhJcld5Q2FtZnVSN0xyREE2ZjJaMklpVi1hdnN6d19vWFB5WFp3?oc=5"
+        },
+        {
+          "title": "Youdao, Inc. 2026 Q3 - Results - Earnings Call Presentation (DAO) 2026-11-19 - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnlKTkowbUcteE1vV2ZSdkJoeUNEdENKR0E2OGx1TkNYTDBfT2lnM3dQc0lDTEJtZ3ZqUE1EQVZVT1FGQkd1S3k4b0ZaOTJ4eXB5dDZSZUwzUzZQWW9pUUR2Y2V2YnJkV2xWOXQ4dkw4NF9nQm9Ramdlb3NqblB2ZnNUUnQtX2tVVlJzLTFTRDg3ckJsdWNtd1Rn?oc=5"
         }
       ]
     },
     {
       "symbol": "USAR",
       "name": "USA Rare Earth, Inc.",
-      "price": 5.83,
-      "change_pct": 12.13,
-      "change": 0.63,
-      "volume": 18693795,
+      "price": 5.67,
+      "change_pct": 8.94,
+      "change": 0.47,
+      "volume": 56500236,
       "name_zh": "",
       "spark": [
         5.33,
-        5.3655,
-        5.3406,
         5.3284,
-        5.295,
-        5.47,
         5.505,
-        5.6779,
-        5.76,
         5.8601,
-        5.855
+        5.7426,
+        5.625,
+        5.648,
+        5.56,
+        5.538,
+        5.3844,
+        5.375,
+        5.385,
+        5.45,
+        5.5448,
+        5.46,
+        5.505,
+        5.5399,
+        5.635,
+        5.675,
+        5.708,
+        5.725,
+        5.655,
+        5.605,
+        5.57,
+        5.585,
+        5.645
       ],
       "news": [
         {
-          "title": "USA Rare Earth, Inc. (USAR.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "title": "USA Rare Earth climbs 12% alongside funding package default risk (USAR) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3aWJ2VGdjN0h4OWZtbkRydWdPbVg2dTJtcTJlOU5ZbnlTeUZob2tzNFp4bUpKY1FNLWY4S3MyS0Jwenk4RVRYQkwydi1FMUZib0pzY1FB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFhHSm9IMXRJWnRCVS1TRmdFenY2VU1BemRJM2Y4ZVBvbWhxdFl2a3R3eE1oSVBQV2JPVGVhVjU1REF3dVpNSzlEMDNLV1JHSVN5WU9TaTljNkZGNkNSQU5ubFFmbkVucTJZRXdLNERPWEl0WGpwMndZNjNWeURiaDNVVTFBcGp1azJZUWt2bEl4LTNaZ1luSU94cUJEMklLa2hnSl9uTThtNGZpMkE?oc=5"
         },
         {
-          "title": "MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away - Benzinga",
+          "title": "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right. - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSU5ZTnVPQ2JyQUc3Z0RwNWdiTXl0QTZqdWRDbzJUeWN3Q3A4cWdrVnNNUU5VX1RmYnJIdTR3bGhVNndBNE9PS1JkaE93b0F2dmNIUWEyaWhkY211cmo3VWxRMzdlMVp0Tm5sdlZPS3FhYUZONlpHQnlZNEtNcGdpRWxIYXA4TS1jeDdUM3N4RzBOYjJfcFFVcWl2NXM3Z3pPR1dybVRQZmw1cUx5aVVLSWJ5ZDNWYU54aGtoSy01TDFkRi0yMVFLcUNmYzFVQmpHelp4QVlsQ1N1WHJsUmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcER3LXY3TFJfYUVSZXZkSVliOXItdEt4TEF2RmN0OGF1M0NsNHNkQWVaeEg5S09BVGp4V0NJOWlrVVVUMFVlc3lXMmhMRUFSUXVPVF9xX0dqVmFOMmZUWlVDQk9mYXB3RnRQQi1EWURIWmdpQm9XVnJsYzdTVUE2RXQ5ZkZiSjZXNkNpejVRZkpETU81SnczLWJGTW8?oc=5"
         },
         {
-          "title": "2 Rare Earth Mining Stocks Rallying Today - Schaeffer's Investment Research",
+          "title": "Roth MKM Cut Its USA Rare Earth Target in Half. It Still Sees 93% Upside - TIKR.com",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmc1aGR6c2NQOEs4X1U1SktCVExaQldRSFA3aXI1c0lpSXZzMkgzTWRyYkNOcmY2blVpd0E2czVFd0V1Nnp1b3V0RUkwVWlLNDR0am5JUTlNSk9oU2oyalhmQUM1Tjk4WHhHOGp4THdMcFFHRjNoWGdwOFZzZFN1OVhDVnppWjQyOTkyNG5aczZpdE9Rc0hkb2ZDaWloZU1iSkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT3FyVk9YZ0N1MGxTZTZvX0pQM05zN0VHY3BZV2VmTktDZ3BtZlhUNU12M2FITFBHTko4ZVd0eF85Q3JqQWRDNTdpM3BKd1g5RXVGRHpaNGtYa2xySExSTHVyajFfbHYwM1VIRlY1WVVwRUhmNlIzbl9OU25iUEdNdGJpZzhlZk5idl9US1J1SV8zcUUzNjd1RHp1M0o?oc=5"
         }
       ]
     },
     {
-      "symbol": "KBR",
-      "name": "KBR, Inc.",
-      "price": 38.08,
-      "change_pct": 6.43,
-      "change": 2.3,
-      "volume": 380835,
+      "symbol": "TREX",
+      "name": "Trex Company, Inc.",
+      "price": 51.59,
+      "change_pct": 6.26,
+      "change": 3.04,
+      "volume": 1764247,
       "name_zh": "",
       "spark": [
-        36.575,
-        36.38,
-        36.815,
-        36.98,
-        37.03,
-        37.265,
-        37.25,
-        37.56,
-        37.74,
-        38.08
+        48.71,
+        49.7,
+        50.18,
+        50.49,
+        50.28,
+        50.47,
+        50.23,
+        50.125,
+        50.145,
+        49.95,
+        49.815,
+        50.0,
+        49.79,
+        49.73,
+        49.76,
+        49.87,
+        49.945,
+        50.1,
+        50.015,
+        50.77,
+        50.925,
+        50.825,
+        50.99,
+        51.235,
+        51.29,
+        51.47
       ],
       "news": [
         {
-          "title": "KBR, Inc.(NYSE: KBR) added to S&P 600 - www.marketscreener.com",
+          "title": "Trex Company Stock Price Forecast. Should You Buy TREX? - StockInvest.us",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVFrNFJHR3lJdEJ0RkZ0VkpvU0tjMlFibmVnZmszcXJ0a25VeEhXa1ZpbF84ZFF2SzN3c3luM1lmRDl4SVhCT2pjUU5uOFF0VnlUS0FhX1RyR0RndnR1R3BtU0RPYWRZMkhhS0RTa1BGeGE1ai1ULUtnRUJSVGpYYXJNc3dhMFk2VEtseWVYWQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CRzRfN2JoejFPTlVoWmViUnQzVXNPUnJqX05Vem1NZ3lteWU0ZjI1VEt4WVlPZmwtSDY1b1ZpeHlsbkVNMGdaVw?oc=5"
         },
         {
-          "title": "KBR, Inc. Board of Directors Approves Spin-Off of Trinzic - Nasdaq",
+          "title": "Trex upgraded by Stephens with a new price target - Quantisnow",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZC1vVjN1d1Y2WVF6VnVkQkhha19Tbnh0bFU5ODl0M0paUVhlT1JwdXczVnFrQlJraUFxc3ItT3FvX084cDVKSmFNcHlkZV9DanQwMkV1U21rcll2THN1b2MweE81SGprTjNISTQwdWZtbW13cG9pbm1zN1ZxYkM3dVBrTQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWpENEM0QXJLc2JnT3dyX2lJTDlZdV9pbG5EVm5LWi1yN2JfMUo1aXRjU1pocXk5VVpSOHUwMkU3aGdNV1U2M3ZtYlVwMTI0dzVYNkZteG5rT2VSUFEtYUZsTXVZVUJOaDJtUWh2SElzdXFmdjlPdGp6aTBfTjBudFN3Q095VVN6WGtkV25ZTjc3QQ?oc=5"
         },
         {
-          "title": "KBR, Inc.: The Market Priced In The LNG Roll-Off, Not The Spin-Off (NYSE:KBR) - Seeking Alpha",
+          "title": "Trex Company, Inc. (TREX) Stock Forecasts - Yahoo! Finance Canada",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0VOR3dtWGdwX0IwSFhYUklSVE9QbjZNVE9fUkZxcFBHNmV2U3Rad041RFRXLVF1b0FjemNkcVVlaVJ5SkNVOVVFZUZWdEtncS1CSGdKOE13RVB1SnZwQzBqeWxjMEJmcFRnT1poRnJXdEotZWRRZkRaN21vdHhxbEYxdWZkbjVEZXVlaFNTSmE2VUpVZlg0Wg?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "ALM",
-      "name": "Almonty Industries Inc.",
-      "price": 8.79,
-      "change_pct": 5.96,
-      "change": 0.49,
-      "volume": 2109735,
-      "name_zh": "",
-      "spark": [
-        8.255,
-        8.39,
-        8.32,
-        8.31,
-        8.295,
-        8.335,
-        8.42,
-        8.66,
-        8.69,
-        8.83,
-        8.8
-      ],
-      "news": [
-        {
-          "title": "Almonty Industries Inc. (ALI1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOeHR6YWJmazlvMElyODlhNkdIZFdHTXRWcFF5cXlMbXVlUi1ZY2dfSzRWVUJsb0tmZjRGanFKVGVZQ01VUXVUcFY4UmxURGVRckhFcmZB?oc=5"
-        },
-        {
-          "title": "Almonty Industries Inc. Commences Phase II Infrastructure Build-Out at Sangdong Tungsten Mine - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEVBbDBGMENUcjRDc2ljZ1VrWm9pRVpYaUphV0Rqc2tObndDSUxpeFNGLUczazNydWxMY3NsbW1obUx3UVBjQ184LUNOSElLZ2lLd2tORXBacDhfVlZvRG9iT3JCNXREaW9JZ1pUWUVPU2xhc1FKT25TYmxYYVJTY194TS1sLTZ3cklNdS1CUFUxLUxNYTJITGlkejM5LXBCRzJRU3JlbnBmWHBndkw1WTQ1V3VrbGN0cE1CSVlR?oc=5"
-        },
-        {
-          "title": "Almonty jumps as South Korean tungsten plant achieves continuous 24/7 operation (ALM:NASDAQ) - Seeking Alpha",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWhCaFlXZ1RPdnpjR2NmaVdSdUxObDgyelpTZDkxb2RDejJBdGk3a3NHVWhsajBiWVVVcTdBZVpOckpHajlQZ21GaHk4bldtd2hYaWFUY3o1bE5ZYXUwMUpRc0dWNTVCUEFrcHRqVjFidEZISFBhTWUtcDFjMHB2NmxiN1VzcU1EZkV2YWRaQzAzRmxGTHRnN2VTd0J5Wk5nYlpjY25NMDlvaVNHQnctUFlUTndsUzBn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDRMN0plYWJuMnp2LXV5TVhUNW9zaDhjWkw3Qkk3UVRZWUY2dU5aajREc1NNQVRQenhZUlBJeFlaRlJPVFRnLUtnWHozeDFoYXNSWl9BMmtEbGtFd1hzY1c4SUpZSWtHUDd0TVg3cVB5TmI0SHJhcmpXUTgxcDFrVnNNOFNOYW5ELWZobkFLcjBoVU5w?oc=5"
         }
       ]
     },
     {
       "symbol": "IQMX",
       "name": "IQM Quantum Computers Oyj",
-      "price": 14.26,
-      "change_pct": 5.39,
-      "change": 0.73,
-      "volume": 415846,
+      "price": 14.38,
+      "change_pct": 6.28,
+      "change": 0.85,
+      "volume": 931782,
       "name_zh": "",
       "spark": [
         13.45,
-        13.85,
-        13.9,
         14.18,
-        14.02,
-        14.12,
         13.86,
-        13.915,
-        14.05,
         14.27,
-        14.26
+        14.255,
+        14.31,
+        14.15,
+        14.2,
+        14.245,
+        14.25,
+        14.25,
+        14.356,
+        14.25,
+        14.3968,
+        14.41,
+        14.38,
+        14.28,
+        14.2864,
+        14.22,
+        14.415,
+        14.385,
+        14.38,
+        14.345,
+        14.3346,
+        14.465,
+        14.34
       ],
       "news": [
-        {
-          "title": "IQM Quantum Computers Oyj (IQMX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YX1pBMDFSS092bjVCX01RV1FrMFE3RXFsUTFOUy1admtKejFNRERJNk96bFB1Sk9mZDBBT0Y0a1BSVXNFMnF1OHh1R1owQ1BqM1E?oc=5"
-        },
         {
           "title": "symbol__ Stock Quote Price and Forecast - CNN",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSdzhxNXlrV0NhREhseDV1TDRsS2hPWGJ4TE4yT1VDOG80R1o2RlQwbHotekhaUDVqRng0bWRlMy05OVVidUZjcDZqQ3lja0xW?oc=5"
+        },
+        {
+          "title": "IQM Quantum Computers Oyj (IQMX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YX1pBMDFSS092bjVCX01RV1FrMFE3RXFsUTFOUy1admtKejFNRERJNk96bFB1Sk9mZDBBT0Y0a1BSVXNFMnF1OHh1R1owQ1BqM1E?oc=5"
         },
         {
           "title": "IQM Quantum Computers Oyj (IQMX) stock price, news, quote and history - Yahoo Finance UK",
@@ -196,196 +281,272 @@
       ]
     },
     {
-      "symbol": "RRC",
-      "name": "Range Resources Corporation",
-      "price": 47.62,
-      "change_pct": 4.66,
+      "symbol": "KBR",
+      "name": "KBR, Inc.",
+      "price": 37.91,
+      "change_pct": 5.94,
       "change": 2.12,
-      "volume": 348900,
+      "volume": 2708617,
       "name_zh": "",
       "spark": [
-        46.18,
-        46.3,
-        46.67,
-        46.74,
-        46.88,
-        47.03,
-        47.06,
-        47.44,
-        47.5758,
-        47.64,
-        47.645
+        36.575,
+        36.98,
+        37.25,
+        38.08,
+        37.91,
+        37.68,
+        37.38,
+        37.44,
+        37.48,
+        37.54,
+        37.44,
+        37.48,
+        37.525,
+        37.54,
+        37.81,
+        37.75,
+        37.69,
+        37.77,
+        37.805,
+        37.9,
+        37.91,
+        37.905,
+        37.865,
+        37.92,
+        37.96,
+        37.87
       ],
       "news": [
         {
-          "title": "Are CART, PAG, RRC Obtaining Fair Deals for their Shareholders? - Morningstar",
+          "title": "KBR climbs 6% as monthly gains approach 10% (KBR) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcWJhcnhVeXdSZWtiMEVSY2ZuY1Nkb2hLcG9hR21lVGVkOUV3ZkdzR1hVZVI0emhpVVFpRXJHSFo0M2xQbkxidFRMWjFxVUJjLWNXcG1nQTNqTTI0VnBteTUwQWF6bTZyT1BBNVFRa1kyYVotQU5jZUFvVWExekt3NW12bjNvcnpNdkxCS0FnTlRHc1FaX3l5eEpUVXZUMjg4ZE9fOU9KdVpKM2s4T093WkNhTE96cnlUaldfeGRB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSDVyNzNpQXBzVlVsNG5BRElOclFpUWZrSmFXVkRlR0lWZm8wb2NHMFpBMjBSUW1ySmpzckZfRXN5ckZsUWNWQ28zSVZIMkVoNy15QnpGcHg5YVAzRklNSmdfT0tkNFd3b1dyNWF0LXFvSFN0YzkzTVZWcWlTQ0U3MDIzc0hCZw?oc=5"
         },
         {
-          "title": "Range Resources Stock Price Forecast. Should You Buy RRC? - StockInvest.us",
+          "title": "KBR, Inc. Board of Directors Approves Spin-Off of Trinzic - Nasdaq",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hX1FFdkkyUVc1VDJkR09DeUxOTmRyZUJDZ0FwNElEcThKWGYwOFBkSXpkaHQ3eU5jbmJmdXAwMkF2WktrVGNr?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZC1vVjN1d1Y2WVF6VnVkQkhha19Tbnh0bFU5ODl0M0paUVhlT1JwdXczVnFrQlJraUFxc3ItT3FvX084cDVKSmFNcHlkZV9DanQwMkV1U21rcll2THN1b2MweE81SGprTjNISTQwdWZtbW13cG9pbm1zN1ZxYkM3dVBrTQ?oc=5"
         },
         {
-          "title": "Range Resources Corporation (RRC) Stock Forecasts - Yahoo! Finance Canada",
+          "title": "KBR, Inc.(NYSE: KBR) added to S&P 600 - www.marketscreener.com",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVFxWWJFLURMUWpoUklyZTBmUlB6SC1GT3d1TnpUbmdaN0ZOMHNWSlF2dkFiWERKTlB2ODFMZFlZaWR2dVdWdXFPZlBRdDRFMklkUmRpQW55VVB4VE1ScldodXRCa1Y3Y09rUS1rdlA4R2VaRkYtR3p4RTdRdm9VU1pIcGVIdmo4d1ZQclp4WVBKa1U?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVFrNFJHR3lJdEJ0RkZ0VkpvU0tjMlFibmVnZmszcXJ0a25VeEhXa1ZpbF84ZFF2SzN3c3luM1lmRDl4SVhCT2pjUU5uOFF0VnlUS0FhX1RyR0RndnR1R3BtU0RPYWRZMkhhS0RTa1BGeGE1ai1ULUtnRUJSVGpYYXJNc3dhMFk2VEtseWVYWQ?oc=5"
         }
       ]
     },
     {
-      "symbol": "PPTA",
-      "name": "Perpetua Resources Corp.",
-      "price": 16.69,
-      "change_pct": 4.84,
-      "change": 0.77,
-      "volume": 305246,
+      "symbol": "BEKE",
+      "name": "KE Holdings Inc",
+      "price": 19.0,
+      "change_pct": 5.47,
+      "change": 0.98,
+      "volume": 4678030,
       "name_zh": "",
       "spark": [
-        15.74,
-        15.76,
-        15.86,
-        15.94,
-        16.0,
-        15.97,
-        15.955,
-        16.4,
-        16.31,
-        16.675,
-        16.78
+        18.54,
+        18.59,
+        18.565,
+        18.72,
+        18.71,
+        18.885,
+        18.81,
+        18.835,
+        18.875,
+        18.88,
+        18.8946,
+        18.935,
+        18.955,
+        18.955,
+        18.955,
+        18.965,
+        18.95,
+        18.975,
+        19.015,
+        18.955,
+        18.95,
+        18.955,
+        18.955,
+        19.0,
+        19.035,
+        18.99
       ],
       "news": [
         {
-          "title": "Perpetua Resources Stock Price Forecast. Should You Buy PPTA? - StockInvest.us",
+          "title": "KE Holdings Inc. (2423.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqU0xzSVVLaU4zLXg4UFZDV2NhRUZIQ21YZlNITlE5ZV9JQl8zVjVCWTJPeldaMHJxM1ZaRXlKNUNnYXliQVdsRw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqNkdWM201RDliWTYydTkyUk1WbDF0eUJDQ0FPYlBEVFVqY3JHY1ZXdy10YjJOY1JpVmNLYlZYbHhhd1lvUWc2N2E3S1FpM2lNb2Z3aXZn?oc=5"
         },
         {
-          "title": "Perpetua Resources Corp. Common Shares (PPTA) Stock Price and Data - Business Insider",
+          "title": "KE Holdings Inc. Sponsored ADR (BEKE) Just Overtook the 20-Day Moving Average - Eastern Progress",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tRFlFMmwtcEFHOWhKLUNrdUIzVGdJRVhpa3NsSDFlakYxdFExalJHTEk4Nk52QXVCR21pZ0hUT2FlQzJQTUduYWhKUU5jQ2E3Ty01R05XaTV2Mk4wTmppVTZISFpHRFEz?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU3pfTjYzXzNyQjE3aUFiMW0xd2NVWlpkV3B3R2FTeEhtV0pidmlGUEphaGJ4ZWIyUHFoNWQteU83VHBBQTJaRVhlNUN6RDdpZm5VaXR1QlhmWl9DWHYydWNpRmI0QkFOelBHZ0dwZ21oQS02Rm9NSkcxelRYR0hMNzhMam1BVktGOWxMSkFVTml5TDlpTVoxaUZJWDBNX3VIN1hFZC16dDZRTG52ekRQXzZxNThsVFRORXMtcGxKRHcwUXJlMm45ZTFRR1dsRnNrTXpNdlI4WFBORDBMOVNzYmo0c0lycWZVcHJBdA?oc=5"
         },
         {
-          "title": "PPTA: Perpetua Resources Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "title": "Could Share Buybacks Help KE Holdings (NYSE:BEKE), Freshworks (NASDAQ:FRSH) and BJ's Wholesale (NYSE:BJ) Keep Climbing? - kalkine.ca",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oY0VPM2l4MFgzcmhnREo3THN3SDJ2NmN0Z1Fycm04YlhPcjZ1S2g3QlA4eEQ1VWRrUmkyWGI2Uk1UWk10aFk5RDZn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaHlXRUR3TkZHX0lfTUc1T2ltd1hXVDNMUmU0Y0l3LTh1TTBFX3R0RlVVRTI4bS1YTzdxSWRJQmFGR1hIdHJpXzlzWnpkN2FQWWpJaHBhZjlUa3VTRklQNHVyanl5dnA3bkgtWlZZR1JPQkJKQ3VQLXVCOTlEbEFfR3Q4M3FsOUFxY2hyVEYwdU0wQW55QmhuY1ZjMm1oM3RDN0JSbFpjS3hoYTJSbThtRHVQVWJwUUFRbk1tci1sS3l0Z25scVJHclY0aHZBWk9hUXo2QVRrYw?oc=5"
         }
       ]
     },
     {
-      "symbol": "AMRZ",
-      "name": "Amrize Ltd",
-      "price": 45.33,
-      "change_pct": 4.59,
-      "change": 1.99,
-      "volume": 2819821,
+      "symbol": "VSNT",
+      "name": "Versant Media Group, Inc.",
+      "price": 41.31,
+      "change_pct": 5.03,
+      "change": 1.98,
+      "volume": 3098504,
       "name_zh": "",
       "spark": [
-        45.11,
-        45.11,
-        45.55,
-        45.39,
-        45.235,
-        45.15,
-        45.175,
-        45.215,
-        45.54,
-        45.33,
-        45.32
+        40.451,
+        40.485,
+        40.5,
+        40.325,
+        40.745,
+        40.595,
+        40.255,
+        40.36,
+        40.29,
+        40.425,
+        40.39,
+        40.495,
+        40.51,
+        40.6,
+        40.605,
+        40.55,
+        40.8,
+        41.11,
+        41.07,
+        41.0105,
+        40.8687,
+        40.935,
+        40.8538,
+        41.17,
+        41.08,
+        41.29
       ],
       "news": [
         {
-          "title": "Why Is Amrize Stock Surging Tuesday? - Amrize (NYSE:AMRZ) - Benzinga",
+          "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik - CNBC",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVGlsTTVlRm1KZXBsY1RaeDVZOG5Gc0FEb3UyNFpJdGRzUENzT3N0cWFad0NRaDJXSzI0eHlNRU9sYnM1S0g4cEd5MVhLaWFiR3FWOG15RGFlVU54cEpzZ2FoeWluc2ZOcTAzTV9TdUZaS1FmVVpmcjVNVXhfVTBLT3E2ZzQxMDFVc0h4czdBUHNYOVJoOWdNNjdGdTVCYi1Qb01feFhlXzJmR2lRbWd0eld0aVlMNnhKUk4xRDJKODZwNGNmaHNqeDlwaVV3TjREZTJMWg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2ZDVkZhVTNiZWpHWG5qTTR2ZDlRX2RHdmtMdVhickpOb01yem9Wc0hTNHgyb3RUdGdIbnNSWnR6aUlJWXg5WHBld1B3VTcwNmV0VHNSUnZ5eF9nUEhMWnR2d2lzMnRyYkRyeUpLVVM1Q1R6MG9ZY2dpZ1ZQWEtPbXVPZVVTUFllUXFrWVJRQdIBlAFBVV95cUxNOEFoTzJiZkJiYThNeDJycGxZcVYxTXBTeExYQzlQaHpjZWZSZ010X3ZGX0VvVDJZTzRhMncxZUJLWEJ0WTNKWTlnQjVCQWgxcjU2YnBTUWR1NTFTdWMzU09GWVJxTks5cmJ2OGNzS0lOTFRrOFZhOENjdllnZ1loWFRHOU1xeFJhNjNBcUd1MU1LaHVS?oc=5"
         },
         {
-          "title": "Amrize AG (AMRZ.SW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "title": "Billionaire Len Blavatnik Is Buying a Major Stake in Versant - WSJ",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jVy1PRmRuOXNuaEJWcXlpOHRfaXUwTmllaHdhLWlxTkdvTGJ2NVlsT3dVUzctdFYzYVI4U0JnbmZKQ0lnWEtIWElBQ1VEaFFkb1hUM3Jn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObHhnX2I1REk1ZVdfRThyTjVSMGhKUExndVZwQ0tPODFwZ2wyMDVxblFwWVZEMUtpUTRzQXpYaVZJbHA1QzRUeDBkS0J0eG1fYWJnWXhERk1TME1ISThQeWI3bENHTmlZR0IxdDFIcXhOdmFocHc1WVNBUGppeDlDU1FTOExXN2w3QXBDYUgzS29VZ29ra1dNQ080Q05pYXZMV2RsR3Y2N2JvamFmYXFoVVBrSWt4ZmZxQ0JtTVhBUUd1NFRFYk9nTzEteXNJYjNZOHN6NW4yQzAxWFdIakxXTlEzZ05EWElHNWVGdUcxLV9nZkJmZjZ0Z3Fnbw?oc=5"
         },
         {
-          "title": "AMRZ Stock Price and Chart — NYSE:AMRZ - TradingView",
+          "title": "Versant Media shares rise as Access affiliate agrees to buy BRCC stake (VSNT) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0teHAxOUtwNEhmRFY4LTZGNTdpVHlzVWVmUzN5TGotVmlpTmhfV3pOLU5SS0JpSzYzS0NESnQ3NEhWUEEwcWlLZUhmaE1UdlkxVHNWMDJTWHZiQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbl91YS01NElqdV9hNWh4anRjbF8wdlZmcWprWkdYWHJrMl9fR0ZENllGdDctLWtfWDIyajFLWTFaMXZKOHU2OE5rUjNXWkRfa2U0ZkZQU0NBMklEb2FHYWtOVEt2R1FjeUdXOGxRT1JFeUV2Q3JQMGNaaFpwQmxfZjFfeXhVNEZodlRZRTZZOXZNbmYzeWZwUC1MUVNRMjFDd3JZbzBUNjdPVFB6?oc=5"
         }
       ]
     },
     {
-      "symbol": "EQT",
-      "name": "EQT Corporation",
-      "price": 48.51,
-      "change_pct": 4.66,
-      "change": 2.16,
-      "volume": 1435261,
+      "symbol": "EXE",
+      "name": "Expand Energy Corporation",
+      "price": 86.05,
+      "change_pct": 5.16,
+      "change": 4.22,
+      "volume": 2324990,
       "name_zh": "",
       "spark": [
-        47.05,
-        47.205,
-        47.53,
-        47.575,
-        47.71,
-        47.875,
-        47.9,
-        48.255,
-        48.415,
-        48.5,
-        48.52
+        83.17,
+        83.8,
+        84.03,
+        85.465,
+        85.5,
+        85.305,
+        85.355,
+        85.36,
+        85.285,
+        85.095,
+        84.89,
+        84.96,
+        85.085,
+        85.275,
+        85.33,
+        85.18,
+        85.09,
+        85.29,
+        85.2901,
+        85.35,
+        85.44,
+        85.46,
+        85.54,
+        85.8801,
+        86.03,
+        86.0
       ],
       "news": [
         {
-          "title": "How Is EQT Corporation's Stock Performance Compared to Other Energy Stocks - Barchart.com",
+          "title": "Expand Energy Corporation Market Cap – NASDAQ:EXE - TradingView",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1hVc0lKYUVYZE82RTBrQTBvZ19PdGQteDZtREtNWUNrelg3N1cwb0ZERjR3R3ZyVzdQVzlCaERsUjU3UHllNnI0TTJOZC04Unh1ZVBvdG9CWjhGUEctN1dLenVySVBzX3VZdV9aeWxaNmlZanpDWDNzSU5kMjBmMW10aEg2bzJWN2JTb1lnSkVwUFZIYW44TDhwalp3cW45MjRFS0lfR1VTd2l1ZnRNVmZfLWZYQnZsc1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSWZJSW9kQ19UNDZZSFRBajg0VTB0U09LejlBeVMzRWZ4TzFqU0tldVotLXVXS21Iak1lS1JfNldvMVEtd2ROQURfNXl2M3U1N1pZX2JiZDNESTlhTXQ1N0phNnh2NkxobDg0OHY5Vm9BU3g3aWVwcA?oc=5"
         },
         {
-          "title": "EQT Corp (EQT: NYSE) Stock price and news – Google Finance - Google",
+          "title": "Expand Energy (Nasdaq:EXE) - Stock Analysis - Simply Wall St",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01YTRjcVgzZzFaMlZrekVHSEVwcmR2QWxaRlpGMVFDdDN5YUY2eXAwdU9jZkdGV29Ua3B2TVMzQUpNYmRvQjcyaEZraHYwQUxfbS1yOWZWUWJ2MXdEckQxdE9iZUw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xTjJjS21wRHRqN2pEWUNRNkVIbVJQcVh0bkh0bEdZMW1zYnNmT1B6YzRGU0x6Ri1LY3RHdTdBdXVGUGxMalJXUmVzZjc1RGJUMUVLTk4yMHlTa1dPTUw4NG9BdnYtal9lZkNIRFRlenI?oc=5"
         },
         {
-          "title": "EQT Corp. stock underperforms Monday when compared to competitors - MarketWatch",
+          "title": "Expand Energy (NASDAQ:EXE) Stock Jumps 3.5% - Still a Buy? - MarketBeat",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObkUwVDdkUkxNUmFiczVucWxnN1VqMUxiaW9UWnQ0VHl3dFlWRFJtQUFUZ1BJa05CTlBnQi1jdzBqVTdRZlFiSDg4MHlXX1g1dWJGYTFZcm9Bb09USml0aUpua3BHS3JUSjFYalJ1OWJqeDZscXpGdFZ4R0lvMVhfZkJjcjFrSGdhTzBYTDBoTzJrR3Q2SjRHdnVESkNNaXpVQmpvVVdDdV94YlVYWTVOYUNvTmlUZGlfeG53bHpOZEY2NV80eUxwU3VMdFZPcHpVYkVQSU93V2Fsdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXZTQV9TbzF1OXNkWTNPQmdIMzRwVl9uSmpSUE1kTEZ2bktqSjVCUmJVYm1BS3YxSE4xaFpJX2xWeHl6ZnE2Z0JibXhSMTd5M0twQTJicThYV1JrMHBwVGIyU09rVkU2REpQNTlVVGYzbTFoU0xEVlI5U1lJQ2tET2RYU0Q2cFIyWFF5U1FSX3dkcVR1bzNCU2ZIWnU0SC0tZ181bnJ2bFRSbkg2MmZQVA?oc=5"
         }
       ]
     },
     {
-      "symbol": "CRK",
-      "name": "Comstock Resources, Inc.",
-      "price": 10.81,
-      "change_pct": 4.75,
-      "change": 0.49,
-      "volume": 272071,
+      "symbol": "AMRX",
+      "name": "Amneal Pharmaceuticals, Inc.",
+      "price": 22.91,
+      "change_pct": 4.92,
+      "change": 1.08,
+      "volume": 1634274,
       "name_zh": "",
       "spark": [
-        10.47,
-        10.525,
-        10.545,
-        10.59,
-        10.59,
-        10.64,
-        10.66,
-        10.77,
-        10.78,
-        10.81
+        21.98,
+        22.145,
+        22.155,
+        22.22,
+        22.21,
+        22.33,
+        22.5,
+        22.4,
+        22.38,
+        22.42,
+        22.37,
+        22.47,
+        22.45,
+        22.46,
+        22.5312,
+        22.625,
+        22.66,
+        22.77,
+        22.765,
+        22.775,
+        22.785,
+        22.715,
+        22.675,
+        22.8,
+        22.975,
+        22.8845
       ],
       "news": [
         {
-          "title": "Analysts Have Conflicting Sentiments on These Energy Companies: Comstock Resources (CRK) and BKV Corporation (BKV) - The Globe and Mail",
+          "title": "Amneal Pharmaceuticals, Inc. (AMRX) Stock Forecasts - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeFVYU25SX2ZzN1dfZDBRYW9mTklCMUVFZ0R5VXhDZTdvMENlRHN2Qm1leDFxWC1CVFh5c3U0UEl3Yk8xSWwxRTAxNFh0eFlJSlNsTEl0M3dDdlFZX3hKXzNaOXFwbFRUVXpqdHNYSTlab01fclR1V1RIREpWM1hnX3RmSnRLNzBpWEc5MzNnU1pQU0RwTVNfamxoSkUtdVFzNUE2RHJKRXVyNU5VY01MaHlVNUxRWHZnOWg4MEdOQnBhWFdVWW5YbmlKSl9NYUxTcG5idlhsZFVUR0ZwSElhVHNVM3JjdHVWRXNyU3pjZHBockhfV2JPdlBzeGtfX3FqM2pMTlFCUU9LMU9wdUZ2dEYxTVVUV21Rdnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFYVnhESmprQng2YXhXSDA0d3VHZ1o2aXFnOFhWMlU4YlE2UUdrakJCMFlqRk5neTUxdEczZFVrWXFpRGUwSWJNSERjU243TVpManlQR0dNaTFYZTNhSEFzNDdiZ1R6LV9hSHhqVkg5WkRPa0JXeEFqaC1ud1VxQjNZeTF0cVBFSG9DT29rcw?oc=5"
         },
         {
-          "title": "Comstock Resources: The Bargain Train Is In The Station (NYSE:CRK) - Seeking Alpha",
+          "title": "Amneal Pharmaceuticals, Inc. (AMRX) Stock Forecasts - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVFVUVVaZXdZQXp6QmV1NVVFaDBVS21rNDQzNTQzWW9UaFlNSEY1ZTh0Tl9OQWdZZlN2OXQ1NlZxTXF1TGVCblhJa1pOMTU5MU9aUGs2VWk4Y1BOSW5YRG1ZaUFqSGowTkhWZWNPUUU3V2VRTnJad2JkM0VJem4xcHIwVzV0R05DdnI0YUFqQ2xVb291eDQyNWFFWQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzY1TW8xX0tZZWdxRHg4UFBrYUNzTmozYjR5eXdlTG5mRURPN2dsbjBYa1hFcHpxdDZaS3Jqb3ZtQVFieWJwTDBqeGtIWVlIRlFnRC1Ub3Fmc0NGWnA3ME1wVWZiXzZLaU9rZndyQXUyTjZMdFFoeHlwWDcza2ZJYVdnMHFBLXI2Z0tRQjZqcw?oc=5"
         },
         {
-          "title": "Comstock Resources (CRK) Falls 3.2%, GF Score 59/100 - GuruFocus",
+          "title": "Amneal Pharmaceuticals (AMRX) Stock Is Up 5.5% Today Without Company News - GuruFocus",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGJKb29rVjlYbllWb3RQTUQ3SkZJcHdyUTNFVU03amlzVWgwWUQtNWRVcjVDQWxmQzFRelFLUmJBa2VHbmZoU3lNVXZNTEMwOHlGbjE0a2RhWldFbnVyR0M3eVBKV2gzYklXMUUyZU9JWGdIRFE5bVBaaGRndW91Q2o3dnB2V0NVQTItTE53?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbzlscjc4a2dXZm9FZHZUbHE1R095c0tPVHhOUkZiMGtDTVg4YmFxdFlwRjBqczZ0cWk3UDNkN0szNHQydC1EQXNLMDVxN0JfekVGT1Z1SkZJbEdjbERQdVhGVkg4ZzVmRkU1b3hfQ09DOGZYeHUzbHRHOFduZ3RWa3UycU9DRW9MWFRLM0JaY1kwVUxvV25jaF9LcjRYb3lfdEQ1QmEtSS1lenpL?oc=5"
         }
       ]
     }
@@ -394,25 +555,45 @@
     {
       "symbol": "AXTI",
       "name": "AXT Inc",
-      "price": 34.51,
-      "change_pct": -15.22,
-      "change": -6.19,
-      "volume": 4280069,
+      "price": 34.2,
+      "change_pct": -15.97,
+      "change": -6.5,
+      "volume": 8196955,
       "name_zh": "",
       "spark": [
         34.91,
-        35.205,
-        34.86,
         34.5099,
-        34.235,
-        34.49,
         34.27,
-        34.2842,
-        34.3,
         34.5899,
-        34.45
+        34.8,
+        35.085,
+        34.851,
+        34.46,
+        34.545,
+        34.6305,
+        34.46,
+        34.325,
+        34.33,
+        34.49,
+        34.43,
+        34.31,
+        34.455,
+        34.8346,
+        34.88,
+        34.815,
+        34.75,
+        34.6599,
+        34.65,
+        34.34,
+        34.51,
+        34.2212
       ],
       "news": [
+        {
+          "title": "AXT plunges 16% amid broad technology and semiconductor selling pressure (AXTI) - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSlJuX1lYNTllWk5LRHA3RElYdTZIU1FqMmk2UDU3VTdXOHlWUDNZSnhvTWxEMl8zdmNLdG1mVXdJNzB0LTRDQ3I3VFJlQm5UYko1NUJCRmxsT2Y2YnJUajEzOTNTamp0MDZUU1ZXT3ZMdkxkREZVeF9kS05zU2dhNlRrQVdJR1lxNGYzY2M4am5DY3ktdXJWdlpmUllwa3dOOHUtTWhnU3VPV3dhWGtLZ1pQcnBEdllk?oc=5"
+        },
         {
           "title": "AXT Inc Market Cap – NASDAQ:AXTI - TradingView",
           "title_zh": "",
@@ -422,36 +603,159 @@
           "title": "AXT Inc. (AXTI) Shares Are on a Tear. Here’s Why - Yahoo Finance",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMHNXR19yTkJ3VXZ0cjVkRTNfMG9aR2NBcWlNRUNrSy0wVTdGTGM3U0hmZ2dMTThBV2l0Y1ZPNGE3RjVVV1VvaWFwV3NMUWxJZzRVQlh0c2Roc3ZRTFduYXFJR242VkpSekIxZUhHX0FvSGlxZ29odVlqZWRoTlZJd1l5dm14SVFjVUpmWHpxWDdPQmM?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "price": 277.46,
+      "change_pct": -13.94,
+      "change": -44.95,
+      "volume": 2785483,
+      "name_zh": "",
+      "spark": [
+        307.355,
+        302.25,
+        300.14,
+        296.48,
+        293.205,
+        291.72,
+        286.42,
+        285.91,
+        284.2672,
+        280.975,
+        283.74,
+        284.51,
+        282.165,
+        282.1,
+        283.445,
+        283.655,
+        282.34,
+        283.12,
+        283.4908,
+        280.75,
+        280.63,
+        281.9,
+        281.14,
+        280.25,
+        279.49,
+        278.67
+      ],
+      "news": [
+        {
+          "title": "Cadence Design Systems slides 8% amid broad tech-sector declines (CDNS) - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0wwS2RNSF9LSklWTGR1U0NaMW5zVGJJZnl5MkJDQ0ZDd3VzaGlNcC10V3R0dlRMYkJuYl9CYlZTaFA5TUZhenhfU0VDTGZpZWdqUll4ZEhsbzJBYzJXZnI5SUh0UkliUGRjUHhGQ3dNVXZUOU5XQ29qMjlWNGh4X0IwMHFnRXk0by1sZzk0SG5sY2RyUTYxVzF0YmVhYXBmaWxseWtsSE1LS0c0Znc?oc=5"
         },
         {
-          "title": "AXT in spotlight as Wedbush sees risks from Chinese indium phosphide producers (AXTI) - Seeking Alpha",
+          "title": "Why Is Cadence Design Systems Stock Sinking Tuesday? - Benzinga",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlFTSDJYSVExQUxSaHZwb1JsMXVrX0JUbUtVbHBOWWJXd3ZOQlNtbGZla0I1WV92ZE1CTlpsc01XeVladTc0TUx5c2g4MndPQlJScjlRMmNRT3FCMjNackQzeU9YUGJjNkVQN25sek4yVmFwemdtbzdQbFl2V0dfMHdYUVA0ODAtT19qcU96X0Jwd2RteWFVN3ZiZ2ZRSGhCNy1kUHhCQUVTVjVHdVdHam9ZRnJlSWs?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2hFSWZfcGtNUmdzRHI2Znc3d1VKVG5TXy1ZWnFnUkdFQ09RQmEyb2hIQXdEX0F6UHQxOVUyTEZzV0NldFZOdGhoRVFPQzRCalprcTh2N0drbjNRdGVUejUyN3V2NEZ2X3AzemhNT05tZXdXN0x4QU13bFFMdExCLXdadmRYZlhUOTMwanZ0RGFBanE2aUxWYnRRWTF3cWJOTEV0dXFUQQ?oc=5"
+        },
+        {
+          "title": "Cadence Design Systems, Inc. Market Cap – BMV:CDNS - TradingView",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBalVhN1M3d1RMLXlXVVF1MTd4OE9KNFZCYkE1RkNfcU40bXVRQ3ZJWGVTVFVpTncyRVZlZGdZNUx5UXZ1cEhjQ0JGNFRBR1dvLUdMMWEyUDFpT09qSWFWS3FrdVl3N1Y0dFVvUFZqLXJzdWRjcHc?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp.",
+      "price": 247.34,
+      "change_pct": -13.07,
+      "change": -37.2,
+      "volume": 10879329,
+      "name_zh": "",
+      "spark": [
+        248.32,
+        249.78,
+        248.3,
+        247.4,
+        246.11,
+        247.24,
+        245.741,
+        244.9066,
+        244.3799,
+        245.26,
+        243.555,
+        242.27,
+        243.29,
+        243.435,
+        243.44,
+        243.63,
+        245.48,
+        246.68,
+        247.27,
+        247.17,
+        246.21,
+        246.07,
+        246.3,
+        245.905,
+        247.425,
+        246.47
+      ],
+      "news": [
+        {
+          "title": "Coherent Stock Tumbles Tuesday: What's Going On? - Benzinga",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcDBPcGt1U3ppTG9rckt3amx3TEtzVlpDb2xGd0IwSHRRbFVDRVhldWtsZVRDdFY5d2lXWUFma1Q4MlpLb2hkYVQ4cWo2RHZQdERpRC1fcEtfNFlXY1Zzem5vbENzMVVrcEtHaFlaSnl3TWlrVDBrYjVBX3p4YjBweFNLWDFKUksyR3RnQXlRLWljekpnTXB4aXRVY3BDSnMxaEkzak9zRXFXdw?oc=5"
+        },
+        {
+          "title": "Coherent slides 14% amid sector retreat (COHR) - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVp3eE5UdUgxc0hOQWY0RWhpZ3FrMm1tZjd3VFAxdG8tQWhQaGRoQVRRcEo5eDJjTmxxZlg3Y0Z2YlViVTd0ZUtRWkNqa2dya1B2dklhR2VhTl9ZVkstZkI3bVhoSlNsczhSYWF6QlVWR2hkdEs1MURZeTJwQkNTTmx3?oc=5"
+        },
+        {
+          "title": "COHR | Coherent Corp. Stock Overview (Mexico) - Barron's",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZGFmVWxXMm55MTZHZzFQUGtheWYzUndueVhFaTRUQWZaRFhlTEdlal9aTENvUUhhbUh1QXRfUTNhSXFEVjdkX3lzOVRfWE9CNEpSTHVNRWkxSW9IVWRrZm93LWlUbEFCSHFGUDlnMA?oc=5"
         }
       ]
     },
     {
       "symbol": "LEGN",
       "name": "Legend Biotech Corporation",
-      "price": 16.82,
-      "change_pct": -13.88,
-      "change": -2.71,
-      "volume": 2488837,
+      "price": 17.26,
+      "change_pct": -11.62,
+      "change": -2.27,
+      "volume": 6364040,
       "name_zh": "",
       "spark": [
         17.6925,
-        17.096,
-        16.61,
         16.73,
-        16.57,
-        16.705,
         16.78,
-        16.75,
-        16.7771,
         16.82,
-        16.82
+        16.84,
+        16.8442,
+        16.61,
+        16.84,
+        16.835,
+        16.63,
+        16.635,
+        16.62,
+        16.44,
+        16.47,
+        16.58,
+        16.74,
+        16.915,
+        16.91,
+        16.915,
+        16.875,
+        16.835,
+        16.815,
+        16.86,
+        16.735,
+        16.88,
+        17.285
       ],
       "news": [
+        {
+          "title": "Legend Biotech loses 14% as recent rally reverses (LEGN) - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGhpY0RKTzd5aDdWc1k0WnBBbTUzbk82MnZMWGtNS0RCakJKZE94OVpvNFhsdHNHSUhVRTRiODRqQ0h6SElaYWdYOFNwQ3RlU01zdUIyTGFlSFdWd2hIc3dpOC01OEVOV0V1NDFwV21mbnZhNjNGTjJoWmg2dHh0bUM3bkg0S0tCQnRSTzl6MlVEeHVFdG5KOVlR?oc=5"
+        },
         {
           "title": "Legend Biotech Corporation (LEGN) stock price, news, quote and history - Yahoo Finance Singapore",
           "title_zh": "",
@@ -461,323 +765,330 @@
           "title": "Legend Biotech extends gains; advances 14% (LEGN) - Seeking Alpha",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT0ZxRUhPVmk5ZmlfNTZ3MW5SVWZHVU1PYTh6NGZYNjgyc3paTTFCSXAwTUpCcFRIUnpXMDRQNGdibUpHUFJYMXRsc1VITG53ZV81LXZ4QkNVZkVRbjU0U0ZXSndjLUJaNmpMYU1GcklDQjBSZGgtLXBmUEVzWFpYdzVNaGE?oc=5"
-        },
-        {
-          "title": "Legend Biotech: Ye Wang Reports 4.95M-Share Liquidation Disposal - StockTitan",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQS1qQWhCOC1HeW55N0EzTV9WejZlZG9GWjUydTJvVkhkZHRPejZBem1ndHJ1RS05OWFXcUpkSUxPTUxaTWJKb3IyOUlhM19WZHpkT1NmOTVuVVN3ajF5TnVGTU54Sno4aHFZZWM4VXFNak1fUGE1UUM1TjRyYkctNlFzRkZTa1RfVVUxUDU0d00wNGV4TUxObzFtWmJIYXBnRjZON1hfY0hZRHI3R1BIMGxPYw?oc=5"
         }
       ]
     },
     {
-      "symbol": "COHR",
-      "name": "Coherent Corp.",
-      "price": 248.27,
-      "change_pct": -12.75,
-      "change": -36.27,
-      "volume": 4080350,
+      "symbol": "CAMT",
+      "name": "Camtek Ltd.",
+      "price": 79.6,
+      "change_pct": -11.1,
+      "change": -9.94,
+      "volume": 757894,
       "name_zh": "",
       "spark": [
-        248.32,
-        250.63,
-        251.46,
-        249.78,
-        249.01,
-        252.6899,
-        248.3,
-        247.066,
-        246.0,
-        247.8099,
-        248.3119
+        82.0,
+        82.41,
+        82.45,
+        83.015,
+        83.09,
+        83.42,
+        83.27,
+        83.55,
+        82.49,
+        82.84,
+        82.41,
+        82.53,
+        81.5,
+        81.96,
+        81.45,
+        81.31,
+        81.1,
+        81.21,
+        81.31,
+        81.52,
+        81.28,
+        81.325,
+        80.8,
+        80.64,
+        80.5901,
+        79.81
       ],
       "news": [
         {
-          "title": "COHR | Coherent Corp. Stock Overview (Mexico) - Barron's",
+          "title": "CAMT - Camtek Ltd. | News - OTC Markets",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZGFmVWxXMm55MTZHZzFQUGtheWYzUndueVhFaTRUQWZaRFhlTEdlal9aTENvUUhhbUh1QXRfUTNhSXFEVjdkX3lzOVRfWE9CNEpSTHVNRWkxSW9IVWRrZm93LWlUbEFCSHFGUDlnMA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOUZMSTIxdTZ0N3RsaTNLVFR4TE9IeE5xQ2c5d0ZfZWxqa1J1ZGk2VjRrY080SXlSb1BkNnpXX0E5Ym5SNmdlX1FQcTI4eTA1cGo2S29Pd1AwaTZHbWpRUTMwVzFlUGdLNW5SQzdaY1hXSTlGemkxcDdkS3A2aXBRQWYySG9xaDBxUGN3SUIzRnI5YWZheWFJcGI2SGZBdlZPaFA5NVN2S0VZS2M1R0o3QnhuaGg3VHhCOHYwYnFRaUxoM1pWckZSb3RDbjVmaWc2dDJYVWJ3ZVd3d25NdElPTkI1ZlcxbXNPRXZnUnF0UFQ4cER6NVUzMHVDbEl3UWxRa1c4bkFn?oc=5"
         },
         {
-          "title": "BofA's Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It's Tumbling 12% as Chip Stocks Sell Off on China Curbs - 24/7 Wall St.",
+          "title": "Camtek (CAMT) Declines More Than Market: Some Information for Investors - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVDNwSkdDVDNvaVR3dklOZWhlRjVkUmkzVEFqRDlDS0JqN2JBMXVOUFJXMEQwZzFSWFBzWmVyUlZicU90QXppdVE0enpxc1VuZm9LcTJ2SFR2X3hRazdSa1YzQWwxOEExY3BLZUFMSFdjRkVTYmxXSlBnXzJzR1dUUnNBSjROTWRKWENJWWdtS3VPVGFvUHVLQmRibkxUREhIRTVLUWNwLVAyQW5lUUNGSU1vSnVtWkZmZEI1WDNrMDNEd3kwWFhqUGl6TWd6UUpCUlExR3hSeVdZQ09DSVVFZ3lYZmcwX196c2VuajZLdjdZVXdYbEU2MWx5TG91MHhmdTZPQw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRnhaTHl4ejFqYXl0Y19DSHRCd1VIZVBMVWIyRVE2dUI4VGdaZ1JtT3lDS1FrTmJsT0VVeGo3eVlsMmU0SG4tSTB2X0NGZXp4TjR6ZVNVVVBkTDktTnAwMmIteDZwMG5iNVNTZWg3SnNxbTFEQUxuNU9aem1aMjY5UEo0OTZvbmNHVXlUVGRZNmlZcmRncjhzWENVQ0xrZw?oc=5"
         },
         {
-          "title": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027? - The Globe and Mail",
+          "title": "Camtek: Much Better Entry Point Now, But Still Not Good Enough For Me - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQV2w3dlZUTFkzMmJBejlyNV8ySEd2ZzlnMVpGRVo5SWJQVVBiaExFRE1MeWRKV2hubVFFX2V3dXpZaHlJZjM1Qk5iNlQwNUU5eUhxalM4Z2tEaGVVS2dtTTFFRTN1RUxKRUxPeXBBRUhqcmRCb0pTWWlGeFVNZzlFRjhwOXNCckdCbms3WkFZWHQ0NmltaFhhYWJBWGVDbF9ZRkR3RTM4cjF6MUxObWhNbnd5RVphV2daMmwwd2JiVUFRaUVpQmdhaUE4VGlVX3Y3Zm93N21CRmlGdUc2dDJyamI5Y3VpSXVpUC1SYlhyRl9WNHFieFRvOXhuVkJYT2NvcWFnQUlQdVFMS0VnN2ZNOUkxLXR0ZVNranc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWxHcEx6YkFvbVExa3hSVnh0LXJDLUd2X0VKWl9xLVM1QVNWVjR1YjZvV3RBT3FlLUVyZVU2U3VEdHJaV1Vla1pRM0l5N3o5WWZNNlkwMTNEaXE0TGRVSk9TWDBFOWk3UHdkVkFleTJJZUhnbFlCbXNsZGpKX3B5Ul9mWkU3M2hUZzJac2x3dUdwTW01N25ORGI1SGkwY3YwZWxWQ2tobUZFSlk?oc=5"
         }
       ]
     },
     {
-      "symbol": "MXL",
-      "name": "MaxLinear, Inc",
-      "price": 46.99,
-      "change_pct": -11.06,
-      "change": -5.85,
-      "volume": 386807,
+      "symbol": "RGTI",
+      "name": "Rigetti Computing, Inc.",
+      "price": 11.37,
+      "change_pct": -11.07,
+      "change": -1.42,
+      "volume": 13926499,
       "name_zh": "",
       "spark": [
-        48.28,
-        48.6399,
-        47.8763,
-        47.31,
-        46.89,
-        47.425,
-        46.97,
-        46.555,
-        46.645,
-        47.03,
-        47.0
+        12.13,
+        12.065,
+        11.955,
+        12.09,
+        11.9103,
+        11.815,
+        11.725,
+        11.6399,
+        11.64,
+        11.645,
+        11.53,
+        11.55,
+        11.56,
+        11.575,
+        11.5405,
+        11.53,
+        11.55,
+        11.605,
+        11.66,
+        11.695,
+        11.72,
+        11.6101,
+        11.61,
+        11.5,
+        11.4305,
+        11.375
       ],
       "news": [
         {
-          "title": "MaxLinear, Inc (MXL) Stock Forecasts - Yahoo! Finance Canada",
+          "title": "IonQ and Rigetti Soar 28% in a Week as Quantum Stocks Rally With Tech. Take Profits, or Buy More? - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlowTm82M2I4ajZCcnZiUGg1RTlDTTRSakRsa09ZQ3MwVmNia0V6UUt0c0R5a1IzOVJmZHdtX2pEc2FveXFJU3hqMnA4MVhhd21tOUVoLWp0cDgtOHlENHJiT0dIbzdjUGtwZlhoUC1fQTN0Ynp3T2puSC1ib1ZyUzVxcFpUbVZLUDBuTFN3MDJORkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSEJNblVSUENTbFlIWXVpdVIzMTdrYjNITmRwa0o0YXdqcHIzTFZmaUNKbkNiVjFGUFlzWTJhTm1MUnU2WloxcEdPcGYxVDRuRzZVOHJEVWVrdVR6T3VqcXZ1cTF5MlQ0Q3lydElXY2FUVEZHUFlVbXNnRFFfRWtDMnNNelFicDlJTkIxLXUtZm9UYjVp?oc=5"
         },
         {
-          "title": "Maxlinear Stock Price Forecast. Should You Buy MXL? - StockInvest.us",
+          "title": "Rigetti Computing loses 9% as quantum-computing peers also decline (RGTI) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95dkJ3cEhjbVJNTkFhTndkaUI1THFTV3o3aXprRnlNM09qRVo1ZUlaYkZHaXlQUFE2Y2tndlVPb0JMYjExV0pR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWRWOFVFcXZDeHFGblZjOW13cUtUM3B0VVlZRVkybzl5X1Z5eEpSel85ZHJhU01JWHZhX2N2RkN5LVd1TldfRDhsMllpMDY0NWhvUWpyTW5KY21lY1FubDAwUk1PVHJvRjUycXFjNkMzVmM5bmdoMVFTV0pIblIydDFYUDBIMFBuZUt5X0lHa1ZqUVpTZFQ2ZlhLUnpVVUxkVmtMdXAybFdYN1cyaTBGMA?oc=5"
         },
         {
-          "title": "MaxLinear climbs 11% alongside tech rally (MXL) - Seeking Alpha",
+          "title": "Prediction: This Quantum Computing Stock Will Plunge by 50% (or More) in 2027 - The Motley Fool",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaTBDOXE0X0dHMDFZWnVUMmhNc0xJMndTcXQ5LWxOMjRZaThqdWh3XzZXQ1Q2REhidHVESjJ5c0lNbXRZYkZYZGFncVNEWTJrUC1rYXI4b3U1VGpRXzZ0YnVMWmZnbXJGUzQyMlNFaEtyTDRYemwtUjlGNENLR2NUM1huZ3Y?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjFzamEyVlk0VlUtQm5fX1diYUR0WTZEdEpJUXRGanFsZ0pVelo5UEZKWGNLQkRjYkp4ZzZCY0Q3RkdINmF3LXZCUjdaT1p6OXFsR0pIclJTMFlmS0Z6UHpBR1JQOWpaTXBxZGFobktIR2RsaDIya2VqQ2hZMU9TdWNVVEZTdmN0aFNFRGpETk12bHAyQzJfbU9MVEZEY3FtLWtpRg?oc=5"
         }
       ]
     },
     {
-      "symbol": "ALAB",
-      "name": "Astera Labs, Inc.",
-      "price": 204.41,
-      "change_pct": -8.94,
-      "change": -20.08,
-      "volume": 1359322,
+      "symbol": "SNPS",
+      "name": "Synopsys, Inc.",
+      "price": 420.68,
+      "change_pct": -10.98,
+      "change": -51.89,
+      "volume": 2346008,
       "name_zh": "",
       "spark": [
-        204.74,
-        206.575,
-        205.21,
-        205.38,
-        202.6517,
-        204.05,
-        203.73,
-        203.1068,
-        202.75,
-        204.545,
-        204.39
+        454.3478,
+        444.935,
+        442.66,
+        441.45,
+        437.43,
+        433.91,
+        431.275,
+        430.42,
+        427.99,
+        424.385,
+        425.98,
+        427.95,
+        423.55,
+        423.36,
+        426.195,
+        424.57,
+        423.46,
+        424.52,
+        426.66,
+        425.22,
+        425.47,
+        427.35,
+        425.515,
+        422.78,
+        421.52,
+        420.65
       ],
       "news": [
         {
-          "title": "Astera Labs Stock Slides Monday: Here's Why - Benzinga",
+          "title": "Synopsys Inc (SNPS) Stock Price and Data - Business Insider",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemt4QmdzMEZVNklfdHN0cmhKaXFLUEc2MFlwSktLeUQxcHFBaF9qOE1acWVDRW9wQVdDVTUwYjgyUGhRc1dkaFp3bWRhSkZ0WThGOUZwd1JDMVpOa0JSU3B6QVlHV1VrV1BFNkhHMGItSjlRYzl3cnJCMnZ4anluOXRGUnd1cnNLV1BhWWZoTjNqTWVDZ3BLdnhDNkpUQS1CNXAxYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhSGtOR2d5SlEyeUktWXlmMXo2LU9JVVJrbUJfSEdlUDQ5M0ZmOGt2X2FzZ2RaLXZvdXB4SC00NWNYYXVfZmdTSnVkdHYyYjh3elBXRzFnbFhMUE5YNEFiVWJ3MUw1aHBa?oc=5"
         },
         {
-          "title": "Astera Labs, Inc. Market Cap – NASDAQ:ALAB - TradingView",
+          "title": "Synopsys Inc. stock outperforms competitors despite losses on the day - MarketWatch",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yemFKSDM1RGhxRVc4VXJjRmYta0Y2TUx5bTF2ejJpSzRxel9BbHBCNmtRU2lxekJXUDBTNFFOYU9hZjdYNkdMaGVUY0lyMDRUaGJVQUYybjRqZ1BFTHoxTHlJRGF3ZGE5dGlsVkhvQVV3ZDhkaTdzOUh3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVXNzZDc5WHIyVUZJM2h5S013T1h3UVk0RjdORFVMQmZjbDd3ZmVhUllLNGhxUGdvTTNKVW9ZRWR1TzNEdE9rR19fVVJWRXZkTmFVRkhFQkJyQWNOQTlUR2pNNmxLVHduNndHR2lvY29UdzZ4LURrM0hRMmltMGF3OGktRGlsLWwzX2tBTS0zSVVrdTFYdTFNNkp1VXJBSVRkMGVYa3VVQmEtcmtPaUZ1ODhGYjNvZUZRRV82aEs0eVhQZUJ3b1FadHp4cjRuMEp6amRZRXFpZVFXaVNmTEJ3?oc=5"
         },
         {
-          "title": "What Makes Astera Labs, Inc. (ALAB) a New Buy Stock - Yahoo Finance",
+          "title": "Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030 - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWDJQcWtwYlZpS182ZThiSkFpaUQ3QlBjaGJNY0FvS1Fjbk1TTUV1XzVMdEtud3R5VnNhTWJpNjNEREZoQXNHVmtmcjhtdFFYdWl3bGZuWnB1blVrTjNVdEt1dWtCM3hsZGc4QjQxYnpDMjdmZm1JaWhZaS1TTHd3b3A0R3lIb2pZc25hSkRlRzlOVjZLRkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWhEclhaVVRyMzdiQ1pyS3RKdlVlU1g0R3Q4XzhkNmFDeWVQbXNRWEtQcjA3b3lDVWlQa19WOWwwclU2OERIUUp3Q1NVZ3lkaXBLX2pqcWg5d0JsNFkwS0pTSjZ5anl0NGRGaDVkZ3M3VWJVRnJOZ0Vzbmc2eF9VRGdVVHpiaUxZSWg5LWxPcEwydFgtbkE?oc=5"
         }
       ]
     },
     {
-      "symbol": "TSEM",
-      "name": "Tower Semiconductor Ltd.",
-      "price": 133.4,
-      "change_pct": -8.89,
-      "change": -13.01,
-      "volume": 547018,
+      "symbol": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "price": 9.35,
+      "change_pct": -10.92,
+      "change": -1.14,
+      "volume": 15249321,
       "name_zh": "",
       "spark": [
-        135.905,
-        136.47,
-        135.04,
-        134.29,
-        132.9,
-        132.79,
-        131.64,
-        133.09,
-        132.45,
-        133.4,
-        133.42
+        9.97,
+        9.77,
+        9.85,
+        10.0006,
+        9.9433,
+        9.835,
+        9.76,
+        9.7,
+        9.675,
+        9.6399,
+        9.5399,
+        9.5486,
+        9.54,
+        9.5283,
+        9.495,
+        9.485,
+        9.5178,
+        9.5601,
+        9.575,
+        9.59,
+        9.6,
+        9.545,
+        9.5115,
+        9.46,
+        9.3967,
+        9.355
       ],
       "news": [
         {
-          "title": "Tower Semiconductor climbs 8% as chip stocks rally, rebounding from a monthly slide (TSEM) - Seeking Alpha",
+          "title": "D-Wave Quantum slides 7% as quantum peers trade lower (QBTS) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2ZFTTdBZ3paVmFuLWNRXzZlTGpRQUFvM0hWSVp3X3JoVWVnY3JxTndUakdMNVREalI4ekNxcjNoWFRJX0I5SVMyMkVLUVNVeDh4X0QzaTNldVV1eHdwa3ZacE1XdFlsWWQzcjRDVFc1MHlsbDl4bVZPd2JFaFZwT01YX0pIampPeGYtcEM5Mi0wcDY0cjBzaU5uenFDcnoyMnVXWW5QQWdRbDRxQ3ItbGltWXRnV3FyVk5mM044SkdyS1NEMXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1VyeDI3NHRHazB5QlJjV21YTHJhTm9zWkFMM2NhZVA2Rzh6Vk9JdVROZnJhc2NpTDFqM3NEWTRST0ZPeUJydGN3a2NUWjhXdkNOWWRHWWk2aHpqOHBjNHNPcHJud19mbVpZMXRYaVBjNmpDcjJHSl9STEtpbFpsejB0NVhsQlIzeklDaG91VHA1MVRq?oc=5"
         },
         {
-          "title": "Tower Semiconductor Ltd. (TSEMI80.BK) interactive stock chart - Yahoo Finance UK",
+          "title": "D-Wave Quantum (QBTS) Gears Up for a Busy 2027 as Profitability Remains in Focus - TipRanks",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOcS1lTnMxQktQWGNRTXdnY3FIbllockZIN1pSZExYaThVTlVwcWM3WDdiaW13R1FvVGhFYlF2LS01QTcxLTE2NDR6NEpmSU9KMERMMU1xNWNTb0xrSmFoeTh3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjhCMHJlLUFLTEpkRWdCcXl4LVY4WDdQbDJtVThzTjZPZGptaDhhSUlOY05Id3Y3ZXFmRGFTc3p1bUVGRExCVTFDbTRKSWNpNFFKTm5UOXRmSDVaN2dLbEY2NVZIckhWUGpjcVR6UVhpRDR3SzB6RHFOdDQ3MHFXa3haVE1kZXhqblpPWG42RFdhR3AtOGRQWXZTbmtCMjh3MzczeUJ6dDRDd0Zt?oc=5"
         },
         {
-          "title": "Tower Semiconductor (NasdaqGS:TSEM) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "title": "What Matters Now For D-Wave Stock? - Trefis",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2xONy1HaVV6dDg5a3FGd2FkQXhERm5QamRjeUZOYnh3dTN2c3UtRlpBaWJPN1JQSjRXdm1RTG9teXp2SkZabTBTb3RzZ0ZibTMteDhaTTVPUFZlclRhdHpSWGd4aEFBOFUwQkEtbXFnTU5oSDhrbWxBd2FwbFRqN1BCa2hSZl92MTQxb3pB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDhlQkg4bFNOaGlicVA4VVZqNjkzbDZjblk2WTVIZUMwSE15eWlDUVpQOVFneTFYUlJGSklEekZRV1Z5U2tJb3hIajYyb3hUZ2Q3NWMwMjAwbEE2eWM4VmQ0MFVJcU9YWUNPTTBMZ21ha2tPNDhCdW10eUdQZEJfTFdVVjZCMm1tcGx6dlh0TVVoNVJtcHlrcktn?oc=5"
         }
       ]
     },
     {
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems, Inc.",
-      "price": 1396.62,
-      "change_pct": -8.87,
-      "change": -135.93,
-      "volume": 146773,
+      "symbol": "IONQ",
+      "name": "IonQ, Inc.",
+      "price": 32.53,
+      "change_pct": -10.2,
+      "change": -3.69,
+      "volume": 20841512,
       "name_zh": "",
       "spark": [
-        1428.8,
-        1430.02,
-        1424.64,
-        1421.1899,
-        1408.525,
-        1406.65,
-        1394.14,
-        1386.74,
-        1386.24,
-        1396.915,
-        1395.7
+        34.52,
+        34.4936,
+        34.21,
+        34.57,
+        34.11,
+        33.9109,
+        33.6955,
+        33.48,
+        33.2982,
+        33.3104,
+        32.95,
+        33.01,
+        33.015,
+        32.96,
+        32.85,
+        32.81,
+        32.89,
+        32.97,
+        33.08,
+        33.15,
+        33.16,
+        32.975,
+        32.865,
+        32.64,
+        32.62,
+        32.545
       ],
       "news": [
         {
-          "title": "Monolithic Power Systems Tops $1 Billion in Q3 Sales – a Company First – All-Time Highs Within Reach - FXEmpire",
+          "title": "IonQ retreats about 8% amid prospectus supplement filing - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUUc3SkVuWlp2LTFBNEE0NkpVck1YeW5vQ1JrckFmQ19NbWwzN0tKak5yeERJbkVKNkZCYnVuM2NsU0ZZZGRnd0NVZkFuLUtkd09LZ3M2U0VOb3Jlb0VqNFhMTkw4bTQ5aUx5WWlRWnNiSFhUT2ktclI0eVhCZmNEbEQ1b2dNZzRpaG41bnpqcVZPMDNWaERYSlkyWWhCcHg0TElmSVN3NjZZSEVmaGFjYnNiQWc3cTBPZ1NRQzg5Vkd6amFnWl9wN2JFQVFDVTF0bHh4Z21KLWNrNDExdk9v?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTIxWjFCcHNLRzRQUkhBb2R6a0p2V0dzTEVaX2JGSUp0SGpzZzYtb3kzQ1BVUmpiSC1vZzhocFhSNVZyUGpnUjNyYm92U1FhTFN5Tl9RN05NZEhuUWJ2TThiYUs4NEJyc2hDMWMwTi1XN29jbVdlcW5INDhtVEZtQmdIUGVWWWNLdTFWdWJLZ0pLTkQ3dVFDcw?oc=5"
         },
         {
-          "title": "Monolithic Power Systems (MPWR) Rides Data Center Hopes As Investors Ask If It Is Fully Valued - Yahoo Finance",
+          "title": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks - 24/7 Wall St.",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhzQUxIakJVaHZDajNHVGdxWGV4dnFQeF8zSXdsU1FISEpWb3BfZ1Yzb3IwRzkxaGg0dUt0d3ZMZkQwUTh5YmQxV0tsXzNENlZXR1cyZVpMVG55UTBTTVFwM1BDRXNrbDQ2LVViVGRwZjM5UUVKVXhweEY2dlQwb1V0Q05hY0ZTNzRzUHZIa2ZaM3NCZ284ejdqdVpZbzBjY1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQelFEVWxvY0swWUV6dTNvajJoS1pGRWhSMF90MTFtRWMxQWpzNmduTDVpbDlPbGlxQmNTRjFGQ2hhUU54RVlYcUJIc0JScUJxWFRaemJEWmsxM04yUTZLSXBBemU0RGFYOU02b2NjNVZMMExjcWJxTnZRUGYzOTE3WkhTMThieHZCSlFnaFpmUEdDcWpiS2RWZnV2UXQ3bVJXQ195endSWkVXbFB1aFJ3SVd2SXpBem5WeXo4SmtHN1dFZGxmSTgxMXJkbTVhY2E4RmVIOXhiNlIzUlY4YVNuaXBUMGoweFk5VEFfUDBDUkJOX0NH?oc=5"
         },
         {
-          "title": "Monolithic Power Systems climbs 9% amid broad technology advance (MPWR) - Seeking Alpha",
+          "title": "IonQ Inc (0YB0.DE) stock price, news, quote and history - Yahoo Finance Australia",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXRfV0pLLXJYNDBhNjRyQmNhODA5dlhrYkIzYWhGZjlDbklqRGh0TTF5MjgyeHdrQXltNTRoNkpRcklUVl9rWVllNGVxNHFyZXhLUmVLZVlvNnktQi1haEd5VGhhOXRKQzJidlUwaldET0ZoYzk4aHJfNklZZ05oUEJRelV3OUVDalRtSTlzT3hkSzBFM3hPdlh3dlYtelNJNGNBSWxCN0pUYjhpcWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WQ0ZyTVZlbHhyWG91UHJnXzBfdEIxU3QyVDhrc2lqejBiV1BNaFY2RzhXVjBvdmZWSGw5YzBYakZVREpPNzVlSVJKSXlOOTBfS2wtV1RB?oc=5"
         }
       ]
     },
     {
-      "symbol": "SMTC",
-      "name": "Semtech Corporation",
-      "price": 112.0,
-      "change_pct": -8.75,
-      "change": -10.74,
-      "volume": 357101,
+      "symbol": "CBRS",
+      "name": "Cerebras Systems Inc.",
+      "price": 126.86,
+      "change_pct": -10.27,
+      "change": -14.52,
+      "volume": 5195859,
       "name_zh": "",
       "spark": [
-        113.895,
-        115.28,
-        114.5,
-        113.25,
-        112.93,
-        113.73,
-        112.05,
-        111.85,
-        111.29,
-        112.045,
-        112.24
+        132.3,
+        130.835,
+        129.27,
+        129.83,
+        129.76,
+        128.04,
+        127.935,
+        127.945,
+        127.94,
+        128.885,
+        127.24,
+        126.43,
+        126.24,
+        126.765,
+        126.535,
+        126.66,
+        127.19,
+        128.325,
+        128.7,
+        128.19,
+        128.07,
+        127.935,
+        128.03,
+        127.01,
+        128.09,
+        127.32
       ],
       "news": [
         {
-          "title": "Semtech Corporation Market Cap – NASDAQ:SMTC - TradingView",
+          "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - The Motley Fool",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56QXNReWNRSHFXRHMwRUpOYnBCYXJWQkZ1NjQwMkdXRGczMW9JejZCYjZub093SFp2bTRJOGdXYnJCMGtuWURRcFBiUUhhSWsxeWhxaWs4MnB2OG9oTWVDWXFmRDhkZHBxX3hHU1BRSkItN0xWUUxmdFdn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckVOZjY4NEtuYVRHNUJOQWVoVTVmY29SR1VIYklyUEc0QThtTDRCYTBOZHVCcTFpaTZaMXVWd20wRjR1YlZOLVFkUGlwNmViOW5INHpGakdzcFBwU1ZUSEtONnZmaVJlV0dzMUt4MG5mdy00Y3JPX1hWeGhUVF9vR0duNDQzRGJvc0xpWS1YZ0tmYVUxbFlIVVp6QWxLRi13QkMwRlBLWUNjWHQ5R1UzN2V3b1ZJd3F4QzQyd0x1NEpUSnNFdm4wdFY3NFpvY2RDNlpvRjN0RWNxdlozejJIQVJVdw?oc=5"
         },
         {
-          "title": "Semtech Corporation (SMTC) Stock forecasts - Yahoo Finance UK",
+          "title": "Cerebras Is My Top Chip Pick Heading Into 2027 (NASDAQ:CBRS) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjdHbzM4SF84MUx5ZDdfRTdtZTh6WDZTbGZlanAyVlF4OFM4VVJ0YnpBMEVkS3FjLXZrbzJ0Uko1ZG1hdE9uWmJoLUhZcUthNWdkNFJKSEs4d1VRMnlXMVY0d08tRVV6Rnd5RlVaMVVuaGY5eVpDN1JjdmdKU0piOWYxT0hTRzQ3TFNvRGZ2NlBFZEZy?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2M1TDJ5MlNNSnowektsS3FmX0NxU1dQakxJSHA0YUZBUGhYWTRsc0hMVTdxMFllSVRLSGRUVUxKM2ljb2pxaXAxSEFHcmJIbnV5UzdYMmhFNmY2cTVNSDNmbEVTdkdnd3VpQkl6YW84cXhLS2tpajlPeVBobVNnWWt6N05kM1VNNElIbTVDcXM?oc=5"
         },
         {
-          "title": "Semtech (NasdaqGS:SMTC) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "title": "Cerebras Stock Sinks as AI Export Bill Pressures Chipmakers - Benzinga",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeTVvcTFiUlJRMGpRalpKUXlyRTE2UlpkOWRSTHZ1eDBBdGhtU1FJeGc2Y0R0dzlOWVVqcUtzTEFpZzUzNWxWRzlzVzVMNEpwc3BaaFFUUnZVMzd2U2R5ZFExTWdkbFhWUXZ3SEtYcmtzVnB0SlRuWEs1aHpJUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "LITE",
-      "name": "Lumentum Holdings Inc.",
-      "price": 629.52,
-      "change_pct": -8.6,
-      "change": -59.26,
-      "volume": 830617,
-      "name_zh": "",
-      "spark": [
-        633.04,
-        636.18,
-        634.345,
-        632.445,
-        629.58,
-        632.82,
-        628.4,
-        623.45,
-        624.0,
-        629.64,
-        629.6672
-      ],
-      "news": [
-        {
-          "title": "Is Lumentum Holdings Stock Outperforming the S&P 500? - Yahoo Finance",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTdWSHZHaXFiMjhKeGcwM05tcHQyWlhUYVpwQnRTWnVadjU0VkpYT1J0V3FXcXNXSXBzSlZvWk80VDNrQzZmZVhKYU9zT21Vb3pxLUhnS2hrNURieUtOQWhKSTNoV0RhQ0VtaG1SNjZ2bmR5ZkJMNWtSSmhISTJSNkZZak5HOEEwOGx2VFpvcEIyVWt6c1c4MDh6T2xQYU9EdzJxUlg5UQ?oc=5"
-        },
-        {
-          "title": "Here's Why Lumentum (LITE) is a Strong Growth Stock - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlRvelFIV1hGYm9INVlnUnNmU1VPZHV2T3BTTkNwZ1VCZVVRWk50S2ZnSFRGZnpsR1RTMFUwTjFfbWJWQlFONGlMeWZFM0NWNXJkZzJkQXliN2Uxd080NDA2ZzRXZXNENXRqUmNJOHpuM1hxVUNIZVc5QURkNXpEYWFEWQ?oc=5"
-        },
-        {
-          "title": "Why Lumentum Holdings Stock Rose Today - Moomoo",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbndaRTVSSG93N1poU1FRa1p2V282Sl83YjZITTZ0OHo2Z1JqWl9PcDhQT3dDTDBHMWMyeFFyWWU3QmVvbExWc0hsNDYzcW13czdldFBjSzJjWC1JWGtRWkdHcFM5c2tDT2xRS1NxLVRJeWNtT0xKbHZ1ZmtCc1M3d0t4SGszRWFCWUE?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "TER",
-      "name": "Teradyne, Inc.",
-      "price": 223.28,
-      "change_pct": -8.61,
-      "change": -21.04,
-      "volume": 576022,
-      "name_zh": "",
-      "spark": [
-        225.32,
-        227.34,
-        225.485,
-        224.725,
-        223.34,
-        224.02,
-        223.2125,
-        222.45,
-        222.28,
-        223.33,
-        223.67
-      ],
-      "news": [
-        {
-          "title": "Is Teradyne Stock Outperforming the S&P 500? - Yahoo Finance",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHZsV3pCZXlqWEYyT0ZmSkE1bENsaC13OXZRX1V1bXBLNVZTbWJjN3NXbUxvWFozWk5PaDlxRjBNZ0VQWDdOMDM5OTlXckJSTEdiMFNaSXdMbU1CTnViUl9wajZHaFZlTTU2djJmT0hIRUF5Tmd6OU4tSHV3a2RZYzZUVXlRNER5N0RHTldRc1dicnNscGU0OFFidjhoRlYz?oc=5"
-        },
-        {
-          "title": "Is Teradyne (TER) a Buy as Wall Street Analysts Look Optimistic? - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTTZIMUFfWVBERTM0OVdqZEREU3VWUmh0VHp2TUFBWnpZVElKWFZ3TDlKQnlDZl82VlZ1cTlaQ0REeXB4b1ZuNjdEam5FeS10TGZsa045MnJuQWFVQ1FTRGFucjFHN2JJRnhaOTBzM0dnT1BRbzFfMDk5UDNrT29EWnhlb3o3QW5OdUk4ZExhb0I?oc=5"
-        },
-        {
-          "title": "Teradyne climbs 8% amid broader tech rally (TER) - Seeking Alpha",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXdmdzl1S1o5N0otV2dlckUzdEZrcnluS093aWRacUFYX2xzTF9wVE9TWTM4Xzd0dlZmR2haUUYxaF9QdHFlN1F6a1JXSkpZQnZpM2EzcGhTR1M3QjVGbjh6YUJsWXU3WHBaQTgxM2t5ZTAySnBXaFhpZVhEY252SWVIbU1mdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnN2aGloa01hZzRHRlpLanE0VTlfLXZZdTVWSmNnTXRlRmlHZTJQZE81QkZOa3ZWb1Vnb1QwV3c2YjY4WV96MFNGVkduLTFUTWpialdoeVBhTGtmZHdkak1kM1Jrbm80QzJnOGx1THZCZUNhbnpBTVFoTXl0R3B6WWx1bEUyWHhaTTVwOVVDbmlrOFEyOGJ1RWo4TklJdzVKTkdCbzEwcnEwa19JblVkZVkwQUdHS2NsVEMyTw?oc=5"
         }
       ]
     }
