@@ -1,39 +1,41 @@
 {
-  "updated_at": "2026-12-29T16:31:10.149031+00:00",
+  "updated_at": "2026-12-29T22:21:36.472086+00:00",
   "us_gainers": [
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
-      "price": 32.47,
-      "change_pct": 9.81,
-      "change": 2.9,
-      "volume": 39047050,
+      "price": 32.05,
+      "change_pct": 8.39,
+      "change": 2.48,
+      "volume": 66937780,
       "name_zh": "",
       "spark": [
         33.53,
-        32.9645,
-        33.4243,
         33.51,
-        33.7335,
-        34.07,
         34.02,
-        33.76,
-        33.735,
         33.835,
-        33.43,
-        33.7205,
         33.6272,
-        33.58,
-        33.275,
         33.175,
-        33.12,
-        33.0567,
         32.87,
-        32.96,
-        32.8,
-        32.485,
-        32.38,
-        32.485
+        32.48,
+        32.4,
+        32.84,
+        32.595,
+        32.6366,
+        32.475,
+        32.3501,
+        32.0783,
+        32.005,
+        31.795,
+        31.94,
+        31.92,
+        31.69,
+        31.55,
+        31.74,
+        31.7815,
+        31.9,
+        32.065,
+        32.0
       ],
       "news": [
         {
@@ -42,50 +44,106 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRzJyZlBwdzR6UU56UnhXNDZ2dlk3ZkZrcUtmVm1yNldzT20yQV9mRENzNW9Ud1ZjV2ZLZkRMMmdsWnNGLUozYVQ3UzRwbDJGQl9vcVVPRzJBR1R4Mi1vR2o0cjFoUUNlRVN3U1lDNTZXWFJvem8zMVBqX0xFZ19nS2hxMjFadnpqWjQwYU5oOUl3aUl2a3lITDNrMkxUSElvTGpleTNxeFpaZjcwaVI5UzUyOA?oc=5"
         },
         {
-          "title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here's What Forced Index Buying Could Mean - 24/7 Wall St.",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNOEVHYVkySFRFM0xaRFZBNHFpblA5dmZuYTczQWlseTZKVzlsNEo4WTNrNU1sZGsxMEJIcGY0c0lKSkc2bU41N3RYNzBBQS14clNkeHQ0bUJlY1hWTXdPT1BzSU5xeE4tY0pNcl8xM19ENjV5NzhPX3NNME9EcG5tUy0wZmljRWxNWkJaSl8tb3dFbElldGtvWkdfdENJQVVqZkhVbXJxTldkMXRHVDlYUlAtUDlmZ1dkY2lwbkE0MEtvYTYzWUtwOFdLV09HSmZ0R0IyM1hxTlNiYkxlanZKN2ZIdWxLNFRBUlV0Q0llRG9iR2FCWG11MlQzZ0FkSUF1N1o4?oc=5"
-        },
-        {
           "title": "IonQ Stock Surges On S&P MidCap 400 Inclusion - Schaeffer's Investment Research",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0pUSGptVGVWQW0tMUFGUmRSZjhGSmlRR29xWkVrZ2l5cm9GMnpTYy1MZ0N1RzFjZG11SkZVVU5xREg0MlZNZmpLQ09vN0RWSl9SVG1oVGpOd1l3S1g3WWtnTDRqbWVkT1VhY24zMGxzTEdsRlNsVGtuMk9reE1GdEQtQ3JfTFFwWG15aWQ3Sy1qTDY3MXVvemc1STJXTVpQcTVXVWNqUQ?oc=5"
+        },
+        {
+          "title": "IonQ stock skyrockets 16% after major Wall Street milestone - TheStreet",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW55QzdqQ2JaRFJRc2o2SEJoN3lhc25DUV9kYmQ5czc3Zk9Qbks3OVBqR2FXUnZKd0FRVWVyTmhCNkhSZGxYRmtWTHJrN1lSbkJ2YnZQaEtBaE5SNWZFYnh3Skp2QXB5VW5yS04wMEV3TWZXZzB1cG9TRWNVeFRfR1dGSk16SmRzdGF2Qlpsc1FzMUpLc3lUVW1jUkUxWkF5ckVr?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "BEP",
+      "name": "Brookfield Renewable Partners I",
+      "price": 37.07,
+      "change_pct": 6.92,
+      "change": 2.4,
+      "volume": 4065167,
+      "name_zh": "",
+      "spark": [
+        36.16,
+        36.23,
+        36.71,
+        36.64,
+        36.63,
+        36.47,
+        36.43,
+        36.145,
+        36.22,
+        36.49,
+        36.54,
+        36.5,
+        36.495,
+        36.535,
+        36.515,
+        36.56,
+        36.48,
+        36.49,
+        36.375,
+        36.33,
+        36.5,
+        36.58,
+        36.685,
+        36.825,
+        36.8822,
+        36.815
+      ],
+      "news": [
+        {
+          "title": "Brookfield Renewable adds $1.3 billion in a day as its buyback capacity more than doubles - Quantisnow",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc2JBdmJrQVVVRnBwck9VemNKMGZLelJkVUY3Q1R1dW5kRzJZNFdFUGsyTmpQSVFCdGhaZ3B6RG1xNmVsOEZBZVVPOTRlMGxHSDgwZjVoMmJ3YW9iWWNwdWZxUDFzdEpybkw3WEc5WG9sZDV0YkozZmJyU1Q4dVNKN3F5YzFNTlVNc1R6aDRLeWNacHA0dkJvd0FzM0ZHaTUyZERKRGRYcDBMMGRMTzN4ci1qaUt0M3NhTGVZclBWOXo?oc=5"
+        },
+        {
+          "title": "Brookfield Renewable Partners (TSX:BEP) Stock Could Be 45% Overvalued On Its Dividend Outlook - Yahoo Finance",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU5Kdy0yeTktUDlHWWFXSUt3Ym5SZWc5WFhnczlXenBEMDhOUlV2WEQwT2dMWldCX0NsRk44enJSU1J1YldVYVczbjhqRmV5MG03eHBrWTY2di1EOUtQbWNETko1T2RZZ2g0RWw1R2k1b3ZKbldCSTUwTVNzcnBUTHB2ZWo4dUY4Zzd4eFJhSF9WOVJwZTItOWFLZHp4OER5aWlUTA?oc=5"
+        },
+        {
+          "title": "Brookfield Renewable Partners Inc. authorizes a Buyback Plan. - marketscreener.com",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0VDNi1rSXNYd2lCM19sLVhGX0tXSkZ4eU5yQUh2N1l2OV94YVhRMHZOZk8yX0JRN3BIYncwSUN3enhIQm4yd1pZZHpsaTFneXZhUWhpYTZGaGI0Q2J4b2NMRGtySks4WUl2YjJoNUR5X0tNNWtFOUhrVmp2VTZseE5aX0lnYnl6OXluVS1VeWVzS0lhZjctRWFzRkx5NWFlbW1MQlVpUWZsWmlST1JzdGZn?oc=5"
         }
       ]
     },
     {
       "symbol": "MRNA",
       "name": "Moderna, Inc.",
-      "price": 248.08,
-      "change_pct": 5.65,
-      "change": 13.26,
-      "volume": 3421440,
+      "price": 251.0,
+      "change_pct": 6.89,
+      "change": 16.18,
+      "volume": 8377269,
       "name_zh": "",
       "spark": [
         242.71,
-        243.24,
-        243.3371,
         244.442,
-        243.415,
-        242.85,
         240.9704,
-        242.155,
-        242.58,
         243.305,
-        242.445,
-        243.2851,
         244.56,
-        245.025,
-        245.95,
         245.615,
-        245.425,
-        247.05,
         247.92,
-        247.98,
-        248.7496,
         248.4991,
-        248.62,
-        248.2
+        249.88,
+        251.68,
+        251.2,
+        251.56,
+        251.085,
+        249.96,
+        249.25,
+        249.98,
+        250.6,
+        251.01,
+        250.86,
+        250.455,
+        249.21,
+        249.8366,
+        250.58,
+        253.1,
+        252.7,
+        251.595
       ],
       "news": [
         {
@@ -99,149 +157,101 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNGtFZXFBSUpTQjJvT1JIRFE3TGtMXzZaUWp1eHRwWGlvWjlkM1ZGZHAwd3ZmVFg3YmYzLW9tU1lqOVJoNE5ZN2ZOMDV4UzlFVkZlSDV2eHNGQmNWRU9ManpBbVVNWXY3TThWUG5vSmlDZWVtQm5wZ0lFdmRya1FleklmZ3pjRFJSNEhOUDlrMzYzaFJEb2JKLUp5S0JkU3lFYXJz?oc=5"
         },
         {
-          "title": "Moderna Inc. (MRNA) Analysts Diverge on Outlook - The Globe and Mail",
+          "title": "Moderna Stock Surges: What's Happening? - Benzinga",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNTkwXzAtN3BtbU92WUJmczRrQkpGRmUyUUpmbWYtN2RmTlJtRm9QdjBHQi11SlJ6NVFEMkdMNmxEY2ZacW1fRjN5SDAyQ2RuNTRsZVpXUUxxazdoOTE4aGtZdEF1UkhZZFhvelprX1pZQ3V6S21JY2VWVEZuSVBxRmVPenR2UXpjazhBOUs4VFdrRjVPVnBRQzJRQzZudXJzTTF5MXZ1cWF6MXNFXzRmbjhjanFFd2gyV3QwVUxFZXFOaHd6SWJXRg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWhIYUl2WWJ3VWNIbzVVLVZLa2xqN0pGaDh1Z3VVYWE1Zm55b2l4T0RCcUZldHFpU0ZkZXJ0cG1oY2lVNUc3d3FUZkplcnlWTmlsV3hWVmg2MWUxbTVhLW5QVUFoT2RCRGpoUlg3bVFXUEtlNUcxUGdOQnoxdkViRjhTSjhfWFRZdmlrcWpHYzA5UHpoV1d0OXJHWlBuUQ?oc=5"
         }
       ]
     },
     {
-      "symbol": "TXG",
-      "name": "10x Genomics, Inc.",
-      "price": 74.57,
-      "change_pct": 5.34,
-      "change": 3.78,
-      "volume": 901527,
+      "symbol": "INSW",
+      "name": "International Seaways, Inc.",
+      "price": 118.14,
+      "change_pct": 6.09,
+      "change": 6.78,
+      "volume": 841205,
       "name_zh": "",
       "spark": [
-        71.9612,
-        72.07,
-        71.95,
-        72.0,
-        72.295,
-        72.42,
-        72.7097,
-        73.255,
-        73.71,
-        73.685,
-        74.27,
-        74.26,
-        74.1,
-        74.3,
-        75.47,
-        75.34,
-        75.675,
-        75.92,
-        75.225,
-        75.43,
-        75.02,
-        74.685,
-        74.32,
-        74.57
+        113.38,
+        114.35,
+        114.41,
+        114.945,
+        114.875,
+        115.16,
+        115.155,
+        115.135,
+        115.44,
+        115.66,
+        115.52,
+        115.915,
+        116.26,
+        116.405,
+        116.65,
+        116.45,
+        116.6601,
+        117.36,
+        117.49,
+        117.46,
+        117.45,
+        117.9,
+        117.885,
+        117.965,
+        118.15,
+        118.38
       ],
       "news": [
         {
-          "title": "10x Genomics, Inc. Stock (TXG) - Quote Nasdaq - www.marketscreener.com",
+          "title": "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RaGF5SDJ0dHV3YTE3U2NBLWI5YTZqT00wSHRWUGwwM2VyMjdHalItQVYwTEd4UU5LRnRGbDNOUjQ0M2lXTGNIZHpKQVNCTXViSk81Z3VmeTVCblViOWhUekZnTlp1b0hVR1o3dUc0b0RoMmxlaFBaVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGw3QUxpWDM1a2dTOUFkcnFQSmxCbVBwY0F3Y19nekxJTUtqQmRGOWJPMmpVSTE2UndsMWJ6cjJoYl9QSHFwcklzbW1tWW1FNlFDUXREellzdDlqcjlGXzVvRzFlMU8xNDdxY3E4bVY1YmJyUVZWM29lZGtfdlE4UkR3Q2tseXdkWXBwVUNmNEJhOWZPVzlMYVR6TmtZMXR4dXdB?oc=5"
         },
         {
-          "title": "10x genomics CEO Serge Saxonov sells $1.7M in company stock - Investing.com Nigeria",
+          "title": "International Seaways (NYSE:INSW) Shows Explosive Growth and Improving Fundamentals - ChartMill",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLTBDZWdtbUpleXVLU21YTFVNRTgteE5tZnNKUGNWbEZkSnRuNUVmaWw5NXVNV2tKdFZLVGcxR3R5RHA5c1VPUFhTSUNoWnFZZGZSejBKT3ZGQnVKMXdEM3dDLU12dUtBQWpMV3lfWnNoWnQwdU9QNFgxUlM5U2ZyaEdXaE9JYVcxaGcxZy1BUzhxQWJRVmRpVERBN0lib2lFUDV4TTlzNEhWT1R4ejQwemgwS3VKM01mdHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYkNhVmF0UjFnLUlHX1lVUTBRS2p3TnU4QURYM2tPQzFtYnZwWnNmNjRDRkhaNjBGbVNTWE0tOE9ycG5xZmxRMlE3MXQxeEN6SVNfWEoxcFc1c1BnbkFHYmRJenlJVGczYU5XWGtHS2dkTGVnR0VNNTAzOGhyRHF6MkE5ZG5qNUVfUHRyd1lHQW90SU8tMXc1c1RXOEZzMkhRcUhKTGZmVTdPcC12MUxoV0MxR0c3cThYMWpvMEN3djlXWDRPamRoRklQTVY?oc=5"
         },
         {
-          "title": "10x Genomics to Present at J.P. Morgan Healthcare Jan. 11 - StockTitan",
+          "title": "International Seaways Stock Price Forecast. Should You Buy INSW? - StockInvest.us",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZm9DZGVfUFBaVFBWaEE2UE5qT1pyMGhJeEFDOXFkampQb1VhYWVjZFBsYXZGSlZjVzlRM2dJWkpZYXZVYkJ4TjhiLWNvQnFQUHpjM3RkMlE5R3lOZVU3UF95WWxLNGEwR2trXzFaQmdud1R4d04xd19oMEVpRlZtV21jQU9PdUZnM0pxUW5zYTdVODRtQkh0MTl1VzVyYkp2bTlWdHk0VnRYZUllM2JFVVIzWEllSTZ2akE?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "OKTA",
-      "name": "Okta, Inc.",
-      "price": 241.79,
-      "change_pct": 4.68,
-      "change": 10.82,
-      "volume": 990534,
-      "name_zh": "",
-      "spark": [
-        234.67,
-        238.1,
-        237.765,
-        239.0,
-        236.02,
-        236.445,
-        236.48,
-        236.3599,
-        237.24,
-        237.27,
-        238.14,
-        238.45,
-        239.0,
-        240.16,
-        240.71,
-        240.13,
-        240.58,
-        241.495,
-        242.5,
-        243.2201,
-        242.07,
-        241.655,
-        241.27,
-        242.0
-      ],
-      "news": [
-        {
-          "title": "Should You Buy, Sell, or Hold OKTA Stock After a 159% Rise in a Year? - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUTJWRmwtUmF6ZWYxelNMdklEMXFnR0VyeFVObDUzV0JIVzZscGZLanc1X0lfaDgzMTVOZ1o0cXpNenExQVZhVVdBOF9Rc1QtVDRrdXREdlNvVU5KSkpDZVQ4cW80QlZ0bmNMSWJhTTFNb0tDMkw3NHJSaUE5Yzh6T0Qzc0NyVjFhSVFGSmpqaVRlWXVI?oc=5"
-        },
-        {
-          "title": "Investors Heavily Search Okta, Inc. (OKTA): Here is What You Need to Know - NewsBreak: Local News & Alerts",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkstTXp0ZVFDSVR4czlWSWdZRTAxdUh0eWlzQmxJbGxIRHk3enpWT0ZDSkUxUllOWEJBTV9QaFJGclNoRVg1ZWhMbHhFQ08zcTVFRlhYQmFpRzFGYmh0N2taenNZMTVkX3dGR1JaNFl1R19tX0hBVWNoYTZWaG1NWklBSGFBYzhmdE1Ic2ZpREx6Z1luQ1FGeGJCdTVHUjhzTXNKOUNiQnY2MmFBYmR0Nk9FNXI4WXR2czNVOFV3VkxJZUd6WDYtbUpWMVhaYVR4TGlMVjh3YkU2dmcy?oc=5"
-        },
-        {
-          "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027? - The Motley Fool",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFozUExLRmhXdGVFSXgybVdOcERsYkw1cHhtLTRQdEhoR01GeU9NMVdWREJGOE5BMHdjV1RBNUc4TDNiR0xpZjZZaE5MbjVhMWUtSE0zV2V0RjRMZk9HRHZSaWE2SmZwNUx0QjZpaEhDWkt6NlhGLUFYeWpqZGtOSGtsSHM0UmZiempjTkZaUUJ2ZUZ4bjFxUVlha3F5ckdTVmhGNGVDa0pMZTJLcVlfbl9HU0tnZFZteUxLNGRzOWxmWUZvUFNKUS1FZFFDWGl3X3hYQkhhVHFsajQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BT2F6STkyN2pOY242dUd0MUlRUlV0bFJJNEpBc0JpcjFqak5IS0ZoTHA5YjRzaTBTZW5nMmNkYnN4b05LRVJiRg?oc=5"
         }
       ]
     },
     {
       "symbol": "PBF",
       "name": "PBF Energy Inc.",
-      "price": 64.1,
-      "change_pct": 4.65,
-      "change": 2.85,
-      "volume": 363794,
+      "price": 64.79,
+      "change_pct": 5.78,
+      "change": 3.54,
+      "volume": 1586073,
       "name_zh": "",
       "spark": [
         62.2,
-        62.1,
-        62.3,
         62.28,
-        62.4557,
-        62.68,
         62.975,
-        63.0876,
-        62.95,
         63.07,
-        63.11,
-        63.02,
         62.805,
-        62.81,
-        62.88,
         63.2,
-        63.32,
-        63.27,
         63.69,
-        63.76,
-        63.765,
-        63.86,
-        64.07,
-        64.1
+        63.8175,
+        64.04,
+        63.98,
+        63.92,
+        64.04,
+        64.33,
+        64.4299,
+        64.5936,
+        64.74,
+        64.77,
+        64.595,
+        64.59,
+        64.565,
+        64.31,
+        64.735,
+        64.77,
+        64.89,
+        64.735,
+        64.92
       ],
       "news": [
         {
@@ -250,274 +260,284 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVZEVjNZYU9raVlyelJKRGYxQkV4YVg3UHlsNXJyZlE5dmpNT1Q3ODZrOUNfWVR5OTRiTU1HcWJ4cTcyUVBQVUoxX3VMOE9PUmhTM3I0TEtiWlRFVzhwWmpVRXpMREE5cnFQaFhCZGhKZEdiWVRmYXZwOUVXQnkwb19ia1A3aFNDb0Y3RHRqU3ZLMkJFLUc1ckRydFNPa1ZG?oc=5"
         },
         {
+          "title": "PBF Energy (NYSE:PBF) - Stock Analysis - Simply Wall St",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4amUxUkp6M2lzczFoR1otSXU2Y200UC1FaDh4SkV5Z0hXbkxOOFJiUmowMjdqbUQwMnlQdTUySDc1b3ZocXRKc2lycUJ3eWdLWWY1dFhRX3ZOdzRNdThQLURobW1hQnVEYVE?oc=5"
+        },
+        {
           "title": "PBF Energy Inc. (PBF) Stock Forecasts - Yahoo Finance",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWtDSE5aSGxzS2F0ZXBtdDRTaFlEWWNpcUd1YVV0R3hFcF9xdmd2Y21rMzNmRllnVzBpRFlPQmJiQ0NEUEthbnJMMGR4ZjduOEdtbGozaDhSaVFmWl9SaGlNTnpIVE51QW41SF82b255QmUyWEZqaFlNOEFEQmhlVm53WWFoMW16b3I3eVQ2dno?oc=5"
-        },
-        {
-          "title": "PBF Energy (NYSE:PBF) Delivers High Growth and Improving Fundamentals - ChartMill",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2hmYTNHSzc4MndOZHlUS3pPYWpiLW8tOVdsd29SS28yejZKeDVQNjlrbFpaUGJTVzBhMHlHcWo2V285czlVSW1yVldzcE02cU1oNC0taU93NjJTUHdJeHhYalRhVFN0ZjJ4SHFqbWpSTldpa21ES2ZDWVBSMkc5YS0waFJNYW9nSFFmSXQ4R2tkeFE1X0pMNUljelo0ZllRdjNTbDA2cGNEems3UmFmemFpa25qeHpN?oc=5"
         }
       ]
     },
     {
-      "symbol": "REPL",
-      "name": "Replimune Group, Inc.",
-      "price": 24.25,
-      "change_pct": 4.35,
-      "change": 1.01,
-      "volume": 416329,
+      "symbol": "NMM",
+      "name": "Navios Maritime Partners LP",
+      "price": 99.93,
+      "change_pct": 5.3,
+      "change": 5.03,
+      "volume": 491235,
       "name_zh": "",
       "spark": [
-        23.48,
-        23.63,
-        23.5,
-        23.67,
-        23.585,
-        23.495,
-        23.405,
-        23.43,
-        23.39,
-        23.46,
-        23.71,
-        23.8075,
-        23.87,
-        23.7718,
-        23.795,
-        23.775,
-        23.88,
-        24.03,
-        23.98,
-        24.01,
-        23.965,
-        24.03,
-        24.07,
-        24.25
+        95.25,
+        95.8,
+        96.3,
+        96.5,
+        96.4,
+        97.26,
+        97.7,
+        98.0,
+        98.6,
+        98.58,
+        98.675,
+        99.08,
+        99.17,
+        99.58,
+        99.5,
+        99.7,
+        99.78,
+        100.14,
+        100.37,
+        100.325,
+        99.875,
+        100.29,
+        100.21,
+        99.645,
+        100.07,
+        100.09
       ],
       "news": [
         {
-          "title": "Replimune Executive Sushil Patel Proposes 10,000-Share Sale | REPL SEC Filing - Form 144 - StockTitan",
+          "title": "Navios Maritime Partners stock hits 52-week high at 97.21 USD - Investing.com",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlBlU0k1LWljeDgzdDVnSzVZUW1qZXVNZGJGR3dUSFlvR3BlYWxpZzNSNDRwS2RpMTVLU1RMVmhMUGtWemNTRWFCUlk4OXhlNzhYeUdtZHljblZqaHQzWVdrUmRoOThEZUdLdHdiNlNjVDdmWHUzQl9GaFp2NWV5ZkZfcjQ5MlZOS3NHRXBUODJlZGZ4Tlh0Q3hkSEc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDduN25oSDBRWjd6X2tIOHdjMUU4WmRXNTFvc2RIVy04dEdkNWtLaHRXeHdRSHhkNEpzUldnOFRlOS1kV0pNOHhZVTJNN24yYkU1Smo5UjhNVzB5RGpkRXM5UVVFNjdiVFB0NUJGelNaVHcyR1Iyd2NvN1JNb2Y5T215NlN5NVZJaHY2alJwWTJmWDdXVGtNS29vbkk2ME5ienFyeU9qUnhSMndTQWtpZmJQNy1nVUE?oc=5"
         },
         {
-          "title": "Replimune Group (REPL) Stock Looks Rich After A 141% Run - Yahoo Finance",
+          "title": "Navios Maritime Partners Lp Stock Price Forecast. Should You Buy NMM? - StockInvest.us",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3pUSklHdlVQaWVYanhRV0RtcEV0cXVuS3dQbGswWWdXRzR2LURDSzhnU1FqR0JNNjVMQnY3Q3NUNFUyMFdld25oYnZIa2ZZVWplcXpHRkwzajFHVFZaVklPUmJLTFJqWExTYzZKMjFqZHVFTEw1OTctU1lpaDljb1VCaldfQXpsa1hBQ1BEM2JtUW9ZYktBbmZLaXdHUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aSjdxUlZuZWlCaFJXZzV5OVhrRlZpYU5tY1lwUGdxd3laS2liOVoyaWpNWkVNbXBfdGNkZzlaUGppMGdGU2JJ?oc=5"
         },
         {
-          "title": "Replimune Shares Crash Following FDA Review of Melanoma Treatment - PharmExec.com",
+          "title": "Navios Maritime Partners LP Market Cap – NYSE:NMM - TradingView",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnFpQmRSVkQwOUw0WEs5clZ4TWpfTWZzLWlFY1dqNUhURFdwUUpzTnkyV3UzbWlwNUQxWUJKTlMxMTNrMmhvRmp5eFJtSjY1bDRxbm1KbFhsZjdOa09UY3pPVS1tYUg1SjhtanQ3cFpmTm5QR3hsU1ZGXzUzVXpCdUVZZGdRSjI5bno0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15d1Vkd3RCVEdpWHhtRnY5b0FMQmNfRzhQVzc5Y2lPXzFDT2ZWdzlzQWliVkFyRDh4akxXRHFkT3BiNTBCZ0NJNHZYM2w2amVUb0V5RFZjSXVhWXNHNEl6Q2F6WTA4T0JTLUxYRGhGbW1mNHhuSVE?oc=5"
         }
       ]
     },
     {
-      "symbol": "BEP",
-      "name": "Brookfield Renewable Partners I",
-      "price": 36.17,
-      "change_pct": 4.35,
-      "change": 1.51,
-      "volume": 988294,
+      "symbol": "S",
+      "name": "SentinelOne, Inc.",
+      "price": 36.58,
+      "change_pct": 5.02,
+      "change": 1.75,
+      "volume": 10174865,
       "name_zh": "",
       "spark": [
-        36.16,
-        35.93,
-        36.12,
-        36.23,
-        36.61,
-        36.525,
-        36.71,
-        36.87,
-        36.805,
-        36.64,
-        36.49,
-        36.375,
-        36.63,
-        36.555,
-        36.41,
-        36.47,
-        36.485,
-        36.49,
-        36.43,
-        36.41,
-        36.14,
-        36.145,
-        36.175,
-        36.175
+        34.84,
+        35.49,
+        35.4,
+        35.38,
+        35.565,
+        35.755,
+        36.01,
+        36.0694,
+        36.02,
+        36.0,
+        35.79,
+        35.92,
+        36.13,
+        36.225,
+        36.13,
+        36.24,
+        36.185,
+        36.2,
+        36.19,
+        36.04,
+        36.07,
+        36.165,
+        36.28,
+        36.325,
+        36.365,
+        36.46
       ],
       "news": [
         {
-          "title": "Brookfield Renewable Partners L.P. (BEP-PR.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "title": "SentinelOne Stock Hits 52-Week High — What's Going On? - Benzinga",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16NTdDa3JFd1BOSy1jbDJMQ0MyRW94LXlfcGtWcWhwYTVtODZUWnRyZy1tNnB5VEx2Q3o2dktMMWNpVzYzd183VEpHWjVQWnlFYUVoQlF2V0I?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMC15cEFhV205c2RzeGRYOVduX2hBRjFoZkhHcXVZdElERkVFQUhHUUk4dUc0SVFYZW1QSDdVN1hUcDNPWENaS0ptLTAzeFo2QUJ0dUs1aTYxSUs2RThBLUFkWEtTdm5RTXpSdERzU2l6elNmRGJSVVdWSFZVemE1VEg0Zkxxb1VObkZjMnFGVkloZXN2ZjJJdXB4TU9reFdmZ0FVcVdVMWJJNzdSd0c2OQ?oc=5"
         },
         {
-          "title": "Brookfield Renewable Partners Inc. (BEP) Authorized Repurchases of Up to 35.9M Class A Shares - TradingView",
+          "title": "SentinelOne: Margin Expansion And Agentic AI Could Fuel A 2027 Re-Rating - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMDhvR3UwaDdfbmQ3bUNMTVdKdExhOTAxTTNvZGJqTnJrYVlnd2Q5dWItcW1saXBmSjB3dmxvRDdfU1VCN1phODAxeHM0ekRlSFZEc2d5a0dWYjRJNjRMdHZuSnRXUERQeEJfN2pERGFyanRhUU1QTTlPcGMzZWY5d2Y4a2xwNGdybFRURWtFNFAtQ3RObjNVTF9IdEVWQTcxN1dSX3VsaW5RRkJrZUxHT0dzNTFWSElFc1Mwc01ZbUZPWlo1WFBVSWMyLVJ6aGZHcm1rUHFzaW5SeXVCaUQ3aEI4Vm55SGM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORl81SVo5X1BLOEJDYjdUYXUxZC14bkhmS0JZTnljTkppbjc5OE5rQVlCT3dFUk9GSXNLUE1YSXdYbGJBSnRXa0YtSW5saHpkRE5PN2JnNU96bkhuaE1OUDY3OWZsUnZhZ1BwOW1GckJsTUVoZmVYNmhEQWlRM2lyM3lQbEJNTHRaUnpmaXBNNldYdXBQLWN4X0tjOTkteDJ2Y1hNWEo1VEZjQUVYWGdQNjh3?oc=5"
         },
         {
-          "title": "BEPH: SEC Form 6-K filed by Brookfield BRP Holdings (Canada) Inc. - Quantisnow",
+          "title": "SentinelOne, Inc. (S) Stock Price and Data - Business Insider",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFN4d080MnNsUktGQ2JiaHdJMEhnUGcxLTEwNmY0QjluczFnTHMySnhqRGpLRWp0RjhCTVZuTVFuUkM4VjE4Zm4yR0xSSEg1UllGVWxocHV5VlJEUWFDTUk5eHBHYTRzRzBiNWtpSjl5eWw1bEhaakJWSlg5U1pGOWE3czJfSUpsVXhDTDBmS3BaanhDc1J6MFdQQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3bV83UU55RXp3OWc2LVNxSXBWcFE3YUlwQ0VEMjRxZHZPdTdKcFk2Z1lvLVhPQ0VSM3JCUm1ZZGJZT1FZaVN0ajJuU1dfOHdKdGpfaThCYU1aYWlIdy1TeWU0RmI?oc=5"
         }
       ]
     },
     {
-      "symbol": "NLST",
-      "name": "Netlist, Inc.",
-      "price": 6.5,
-      "change_pct": 4.08,
-      "change": 0.26,
-      "volume": 3931066,
+      "symbol": "BCO",
+      "name": "Brinks Company (The)",
+      "price": 133.67,
+      "change_pct": 5.0,
+      "change": 6.37,
+      "volume": 567860,
       "name_zh": "",
       "spark": [
-        6.36,
-        6.37,
-        6.3,
-        6.33,
-        6.35,
-        6.4,
-        6.4298,
-        6.435,
-        6.535,
-        6.53,
-        6.485,
-        6.575,
-        6.74,
-        6.718,
-        6.57,
-        6.57,
-        6.62,
-        6.595,
-        6.59,
-        6.5999,
-        6.515,
-        6.5024,
-        6.5155,
-        6.51
+        129.71,
+        129.36,
+        129.97,
+        129.39,
+        129.44,
+        130.08,
+        130.21,
+        130.76,
+        130.7,
+        130.52,
+        130.445,
+        130.405,
+        130.03,
+        130.04,
+        130.75,
+        131.185,
+        131.54,
+        131.965,
+        132.32,
+        132.12,
+        132.07,
+        132.32,
+        132.51,
+        133.285,
+        132.91,
+        133.21
       ],
       "news": [
         {
-          "title": "Netlist: A Promising Second Act, But A Complicated Valuation (NASDAQ:NLST) - Seeking Alpha",
+          "title": "Why Is Brink's (BCO) Stock Up Today? Goldman Sachs Lifts Target to $149 - GuruFocus",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRzhfMWJmTVpHRTU0X1htLW5nVG9sbl9XeHF4MEV6TmxfcEZjcFRWM0x5NGd2dFhwR0k0ZUZ0Q2JnVlZSMDc3ZkhkWFFQb1dOYWh1c1U3a0JSR0x4a3F0RWpqelZ3OW9PLXpGYXVHemVYUm9uVmxqRGJ1SWo5ZmNjYndKS1VENG1zQzFudVg0V2V5SXRPMFNZMFE5aVRqcjBO?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnBtWEV1ODUxeXBkR3ZMVmpSdzNRWWN4N0lLRUhFdG5GdV8zRVNsdzBIWVlvQ1VPNGkzcDBJNThFMVAtT1B0VGo2SlZzdUJYc093S2JzT1VsNzhZNVNmUXBERGZPTlljWGU4RndPUDItUVdxRmhoMWFoLUlCOFA3eDNDcGcxR0lTTFUxTHVObWRvVTZLUjVRVlJYbEJzMVFocHhkYm1yb3M?oc=5"
         },
         {
-          "title": "Netlist, Inc. (NLST) is a Great Momentum Stock: Should You Buy? - Yahoo Finance",
+          "title": "BCO | The Brink's Company Analyst Forecasts - Quiver Quantitative",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX1M4cHhvcUxQaGlCOF8yVWd3cXZsbEt2OFBDWlJSY0VLcFI4Tm9tT0lYTVRpWWZLajR2MURqb29scURaNU1vOEhmVjdwVWRNOVVUNkRGazN6TkluVm1yYVpGTnZoc01xbnlYZ2VpZVJGT3hFc1VwMXZqY3ZBTXBxbU8wR2lINVVQV2g5ck4xaFhTMlFCcHRZVlFTcy0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52NUhXY3BmTS1TSkRyd0VsV19aNU5OSVZQdUh1ZjNJMWJTRlBVUndlSkIzTndYZUI4bktQZ3dTbXp3LUIzZWtWVWE1cU93LWVyS09jWHVaZUZuY2M?oc=5"
         },
         {
-          "title": "Netlist Inc Rises 7% Today - StocksToTrade",
+          "title": "Brinks Company (The) (BCO) Stock Forecasts - Yahoo! Finance Canada",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96VDBiYlhzampON3BNT1RrOTNVQ2daQ2o3bkNtbDVoaVNwM2xhZUJTOC1PQ0JSb3ZfNFVSSENydjg4X1lqWGVWNzN0R29wY3h4cWJYMUxwVy1kSEZWOUlGek8yd0wzSnRTVmtVS3l1TjY0dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDRFSDZLbTRPbk84aXI4alh1TjRHX3ZxRWpRdkNhb0JVNUw1Y2NHZElrOV9oSXNHRzY2bXRtRHh3WEFrVWZtRFpfY21hNERWSkNSbHhlQWp3dmVzOFZkWC1XTUxHTjhuSUNnQXM1QjJOVU5sNkg0aEFjSWFvNXpEaC03c0lyZXR3d1paX045S01jSDA?oc=5"
         }
       ]
     },
     {
-      "symbol": "RBRK",
-      "name": "Rubrik, Inc.",
-      "price": 150.06,
-      "change_pct": 4.4,
-      "change": 6.32,
-      "volume": 1410268,
-      "name_zh": "",
-      "spark": [
-        144.4412,
-        145.21,
-        145.63,
-        146.14,
-        144.405,
-        144.87,
-        145.275,
-        145.655,
-        145.66,
-        145.68,
-        146.3408,
-        147.31,
-        147.505,
-        148.4,
-        149.04,
-        148.86,
-        149.45,
-        150.03,
-        150.1,
-        150.01,
-        149.85,
-        150.04,
-        149.6,
-        150.115
-      ],
-      "news": [
-        {
-          "title": "Rubrik Stock Hits 52-Week High — What's Going On? - Benzinga",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUtxd3ljRzVaSmNqdllqNlBGc0dXbmVBQUt2b1RERzNCcFVlUzB3cmJLckdoOVQzR2hBWXh2b091LVZkSXZJdzB0Mk9NSmIxbjFucFpEbGxKLXB5dFBmekM3NnR1UU9xYlcteVhIc25KYXBfNFdESTBaVGl5VWVYTENBMTVMTmlXTUp3bVlpcUdyd0ZWRnNBSlgtQnBDM0xVSUhlR0dxMmg5UQ?oc=5"
-        },
-        {
-          "title": "Rubrik (RBRK) CTO Nithrakashyap acquired 25,752 shares - Quantisnow",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTE41WUc3b3cxVlFSRlN3MnF2WHp1U0J6SGxoU2M0b0FsN0ducWw2U1BfQU9pU01rV2NoMDhxYzBsdjBMbEZwbWVVSGpJdm9QMWZmQVFkenBDMGhzeENNTFU1aXJQelQ0YktEYVVBcGJsM2h1N05zamxmZEZpM1JyQUhwTThCWU96RnlFQlZfMGVWNmJsa05WMGhGRlhiTm43NTdnZ0lmOTRQSHRINGxBckdDNTVLay1wVUZEQ3NkX1BJZw?oc=5"
-        },
-        {
-          "title": "Rubrik, Inc. (RBRK) is a Top-Ranked Momentum Stock: Should You Buy? - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFp4OHlkRllpaUc0R0tpb0h2ZFJONjhTa19peC05OFhSblFTU3kwVVN6STZncExiRFJMZzNqT0xrc1JKWlNkY0pESU53OFhBUTNrWGRfdlZpYURGUzUwVmE0RDg4bXNfYTE0d2xxNS05cnFZeFFMMGtZOUhSNkN5eVhURWk2TnFDY01YelFBUUdsQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "ALM",
-      "name": "Almonty Industries Inc.",
-      "price": 9.7,
-      "change_pct": 3.63,
+      "symbol": "USAR",
+      "name": "USA Rare Earth, Inc.",
+      "price": 7.24,
+      "change_pct": 5.0,
       "change": 0.34,
-      "volume": 3112815,
+      "volume": 150280795,
       "name_zh": "",
       "spark": [
-        9.6199,
-        9.59,
-        9.65,
-        9.574,
-        9.65,
-        9.6395,
-        9.765,
-        9.8,
-        9.74,
-        9.7,
-        9.72,
-        9.805,
-        9.825,
-        9.825,
-        9.695,
-        9.775,
-        9.7588,
-        9.76,
-        9.72,
-        9.755,
-        9.755,
-        9.685,
-        9.705,
-        9.705
+        7.379,
+        7.5,
+        7.745,
+        7.6,
+        7.615,
+        7.495,
+        7.33,
+        7.1811,
+        7.215,
+        7.15,
+        7.2201,
+        7.285,
+        7.09,
+        7.095,
+        7.0967,
+        7.1014,
+        7.1412,
+        7.005,
+        6.995,
+        7.03,
+        7.055,
+        7.0,
+        7.0903,
+        7.1863,
+        7.155,
+        7.3532
       ],
       "news": [
         {
-          "title": "Almonty Industries Inc. (ALM.SW) stock price, news, quote and history - Yahoo Finance UK",
+          "title": "USA Rare Earth Stock Climbs: What's Happening Tuesday? - Benzinga",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LM1FHV0pyOWptQnY0RXMySmExdmZMN09hVDNMLTFLQ1dGYm9vV0pGdmdnb2E1emxLMlA2WTdsVGZmZ3ZTbWF4TG8wMDZBVU1TMlVDNjJRcktkNFRVLXpYSUFEUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnNoTlV6QjNZZnk0eGxqd3NUNU95RmJ0aE01cHNYQUl1MThtWnhZdllKNklnWkt1RXQwNFNhYk14NnBFYVhKcmNTdTNwUy1iNFM5XzFRbXpRNEtsZGtWaUlNMmU5VmV0WEI2dm1PQ1ZsX1A0YXBHaENqbFhKdldmRmhwMlBDUGdZSTVJZ1NNNTdEY1BXSWlHQnRNTVBtcWVNVUtpZkJwTDJ5TmVmV3BfcEh3?oc=5"
         },
         {
-          "title": "Almonty Industries advances 10%, extending gains to third session (ALM) - Seeking Alpha",
+          "title": "Biggest stock movers Monday: UAMY, USAR, UUUU, CRML, AGLT, and others - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGkyaWhEV2F5NTAxQkkxR01BNmFNYXE1cHdvMjZiNkZjQmFwcmpvRXZ6XzFoa0hYd0dzWG41cTdsSXpoX1lSQnpkSnpLN3NSb0JFVW90Q3N4N0VCMF9NY1RHN1QtbDZVTlN4Q3hzVW5QUUIyWmpXOFBmMmNOVUN0SHQ4a19QemJrZkZVR256dTNpdDcwenl3VEZBbnBBZWpOZUI4?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdUJDQ0s2ZkhUdEJiMVAtTVotSWhLQ3RJUkxCa0JuVUJIQWRMUXpodWt5andPcm9qbS01U1FsZ2xuc0hvVGtNSllCRU9aYjItZkk2Q0JMZ2FfLW9oelhIVWVpdWtIbmxyUXRQd0stS3VyY0tFX3kwVTJUY3oyVFB5YjJBM3V2TmVzd19BMkJjS041Z3k1NHNtZ0g0RlNXR3dJSk5GUHdqb08?oc=5"
         },
         {
-          "title": "Almonty Industries Inc. Commences Phase II Infrastructure Build-Out at Sangdong Tungsten Mine - Nasdaq",
+          "title": "USAR Stock Quote Price and Forecast - CNN",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEVBbDBGMENUcjRDc2ljZ1VrWm9pRVpYaUphV0Rqc2tObndDSUxpeFNGLUczazNydWxMY3NsbW1obUx3UVBjQ184LUNOSElLZ2lLd2tORXBacDhfVlZvRG9iT3JCNXREaW9JZ1pUWUVPU2xhc1FKT25TYmxYYVJTY194TS1sLTZ3cklNdS1CUFUxLUxNYTJITGlkejM5LXBCRzJRU3JlbnBmWHBndkw1WTQ1V3VrbGN0cE1CSVlR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tTEI3Y1R4STFoNFBPb1FvSUNmd0lieWJvdGpsVGxTSzdhRjNZLWE2RFB4bkp3QmJ2U2ZQRERmRzR4YjhLaHpfb0tHTTZQTHhM?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta, Inc.",
+      "price": 242.5,
+      "change_pct": 4.99,
+      "change": 11.53,
+      "volume": 2685375,
+      "name_zh": "",
+      "spark": [
+        234.67,
+        239.0,
+        236.48,
+        237.27,
+        239.0,
+        240.13,
+        242.5,
+        241.655,
+        241.3,
+        240.825,
+        239.89,
+        240.17,
+        240.92,
+        241.4,
+        240.605,
+        240.91,
+        241.88,
+        242.01,
+        241.9793,
+        240.91,
+        240.8195,
+        241.435,
+        241.4538,
+        242.15,
+        242.595,
+        242.61
+      ],
+      "news": [
+        {
+          "title": "Okta Stock Jumps Amid Google's Cyber Intrusion Disclosure - Benzinga",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcnkyQ1dyb0Q5Smg3M0JlQjcwZG5xUGJQeFE0Y0diUUU5dDFRUlFvdWVOUXk0Y3l3MnNOTmVNN1N2RkJkeW14cXNQWWJ3eVQ3U0ZmUkJkSWhmdC1vQmJLMHFRLUVtMkZkeUxMMjRfaGFSX0xfdmdDajRXb0dJUEE3ZU12RW82LU9tcl8yOUo2ZE5lU1JZT0dBdHhMc19nSkpMNWVOSGxtNWtNUzRRQVdySDY1VFBLVjh4?oc=5"
+        },
+        {
+          "title": "Okta Stock Jumps Amid Google's Cyber Intrusion Disclosure - TradingView",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT293N3ZLc2RoUXh2aEEwVURuLWwxS3RaXzlMYWh4cnJqdFdMWktDNVhkcmw1V01pNUlKZEYtdlk0OXplNW1VbHVHaGs2VjYySll2WkxhXzNxYXFMejBQeGJPNjBaWVVsTlNzNEh1ZExyQnItWUs2bnFxdW1WRUw5VEhxSzhhMFVQeHZlOVJpd3R5d1ZvUTVlODdMU3o0LW45dUtBYkpTWEhFSTFEZXU4R1MyRl9TUDQ?oc=5"
+        },
+        {
+          "title": "Okta (OKTA) Up 5.0%: GF Value $112.43 vs $242.50 - GuruFocus",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ySDZ2c3g0ZkZDQmtDWXlHaVRyUjc4aXV0RTkzNl9Mc1l3a2pCOHBDcFFVX1h0Z0pfU01MMmNLTHEtNzBKbzhhcnRXUE5hX00?oc=5"
         }
       ]
     }
@@ -526,36 +546,38 @@
     {
       "symbol": "MAAS",
       "name": "Maase Inc.",
-      "price": 13.05,
-      "change_pct": -35.81,
-      "change": -7.28,
-      "volume": 514993,
+      "price": 12.07,
+      "change_pct": -40.63,
+      "change": -8.26,
+      "volume": 1538885,
       "name_zh": "",
       "spark": [
         17.4996,
-        15.42,
-        14.6331,
         14.22,
-        13.9578,
-        13.33,
         13.5027,
-        13.24,
-        13.01,
         13.08,
-        13.16,
-        13.1,
         13.3,
-        13.28,
-        13.36,
         13.23,
-        13.3299,
-        13.21,
         13.5047,
-        13.56,
-        13.39,
         13.0108,
-        13.005,
-        13.05
+        13.3,
+        12.85,
+        12.3,
+        12.4799,
+        12.1099,
+        11.98,
+        11.91,
+        11.57,
+        11.21,
+        11.125,
+        11.12,
+        11.55,
+        12.3,
+        11.9,
+        11.97,
+        12.185,
+        12.1,
+        12.33
       ],
       "news": [
         {
@@ -564,50 +586,161 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGpETTRzeVd0U3NnMWZOX241NVZSSXYtSEJKTmhPZTN5dnFMSlpBMWZ0aWNPM3FLUGdwN3hJSUI4UGV0NWdaaW5LaW1ndXl3S1hUeTl4endFZ28xUmRFLWxPcXA1ZFNkLVp2emdlOHZkVVkyMVZPbHBZb1lGVGhSYjhCYWljcHpKQ04yWWZJQmF5dUVT?oc=5"
         },
         {
+          "title": "MAAS Stock Price and Chart — NASDAQ:MAAS - TradingView",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pdDdvVE5NVGNVR1RZUEU2U1Q2WXdBR0QtTWpKWUxfb3FYM0RCY3RYTFVCekV4dmNJdXFpd1lJTGg4MUxkX3d4SEZJTmNtU0xKN1o3dkNBZTRqNzBT?oc=5"
+        },
+        {
           "title": "Maase (MAAS) Stock Drops 13.6% Today - GuruFocus",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBMHVtTUVFclNlLU1wVGpMZ1Zrb2dQSGF3ZkpNWFZJYV9XcE5jaDdfU2hzQUNMX0dteXB4dkZqcF9oQTBpVExYcDdEYkF0Szg3WHBGdEI5RlJ1RzFKSzFRR29ZdVF3VGpuLVdTMUdSXzlBdUx1VTNnVjh6bw?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "PLBL",
+      "name": "Polibeli Group Ltd",
+      "price": 6.65,
+      "change_pct": -15.39,
+      "change": -1.21,
+      "volume": 223192,
+      "name_zh": "",
+      "spark": [
+        7.83,
+        7.53,
+        7.3156,
+        7.53,
+        7.28,
+        7.4038,
+        7.28,
+        7.265,
+        7.2,
+        7.35,
+        7.1,
+        7.19,
+        7.22,
+        7.1,
+        7.2,
+        7.05,
+        6.86,
+        6.9,
+        6.84,
+        6.8,
+        6.83,
+        6.75,
+        6.61,
+        6.3601,
+        6.57,
+        6.57,
+        6.5701
+      ],
+      "news": [
+        {
+          "title": "Why Is Polibeli Group Stock Gaining Thursday? - Benzinga",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzRuQjRrdUg4N2FXZjNKV191NTdSUENLbll5VGRfR0R4Q19DbGdtXzRNSHFNOVpmazcxVHZqZnM2enBjMlBKYTZyTUkwVXhiVzJRRTh0SEUzbkpVUmYwdTdQS1dXejRmbFhCLUd1bzhydE9iNW5kcThtQTRHNlZYeUYtdktnX3JwV19pS29waGQ4c0ZraFhkNEFZOHJRblVZYWZaTU8zbF8?oc=5"
         },
         {
-          "title": "Maase gains 26%, extending strong monthly gains (MAAS) - Seeking Alpha",
+          "title": "Polibeli Group Ltd Market Cap – NASDAQ:PLBL - TradingView",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHZDRC02RXQ1MmFWdDhZUHhNS1BwaGpwaFRqQTF5eG5EQWJyZEY5WUdGZjh3V25KNWNuTXZQZTM1RUpycXlpOWxfRll3bmpaVjN4TUdDRnpDOFBJaGxiMHZZWEdiN3RmR21MRGFpYS13Y3hRUU9PcXhfRHRpQV9RaExWWE5uRVZ5ZjdB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ITVhUeU5QUFhzaFlpRk5Ea3pHQWg0cDdzTGx0b0ZocHRSeTlMVDJjaXRJRF9HSzhlZVY4RjFrTmZtOE41bkVKY2pMQ0liaDVvSEpGVWFqLUdJTkNRZF9HVUpwRUYtb29Hd3RiR3NXQzRyWVJHRnhfMGx3?oc=5"
+        },
+        {
+          "title": "Polibeli Group Ltd (PLBL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zaVM5QUlueUVwMVgySGUzTXpKNGthVzBUUzY2OFd4cVJwZGNXUnB2dTV5RUs0WnZIcUpLZHc3bmRLTC0tY1Etcm4tdTdqWEhLZlE?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "PURR",
+      "name": "Hyperliquid Strategies Inc",
+      "price": 7.47,
+      "change_pct": -8.46,
+      "change": -0.69,
+      "volume": 14660052,
+      "name_zh": "",
+      "spark": [
+        8.214,
+        8.105,
+        8.12,
+        8.085,
+        8.105,
+        8.13,
+        8.1174,
+        8.13,
+        8.0928,
+        8.08,
+        8.08,
+        8.1,
+        8.055,
+        7.74,
+        7.5966,
+        7.63,
+        7.6503,
+        7.575,
+        7.495,
+        7.49,
+        7.4901,
+        7.44,
+        7.4728,
+        7.505,
+        7.495,
+        7.465
+      ],
+      "news": [
+        {
+          "title": "Stanley Druckenmiller’s Duquesne Family Office Discloses Stake In PURR Stock - Stocktwits",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1lpMGRQaV9yWWFjYmRZSktIeGV0MDdCQXVCVkpaS3IySmtKRHlhaHRPUmpCblM3NVJCOFB0Y0lreFdmaWxCVmpaUnl4OWRjSm91NmxUMEt4VFNEdG1pcGVfM25sY3c2VFVEUTF4WmkxY05TSGRQbjA1TVA5WFZKdmdyQ1k4N0tELTRabnhOekExOXEza25LRzRjUkZxNjZDbTRfSkNfVEN1QQ?oc=5"
+        },
+        {
+          "title": "Hyperliquid Strategies Inc Market Cap – NASDAQ:PURR - TradingView",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUZ3pDQWctYy1qZmhBNktNcFN6YWN1Vy1UcUZsUFB4OUlEMEdkMTZiNGdQaE1XV3FENG5xMUM3b0V6RGxfczlPTUFVeHhMZ05GN00zcnl1bXpVVENiMndlOUlETmJ5OV82cVlNMTRnZnAxVmJUVkhyNmlB?oc=5"
+        },
+        {
+          "title": "Hyperliquid Strategies: Bullish On Hyperliquid, Bearish On The Investment (NASDAQ:PURR) - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXNXbG85YVh4X19vZG5jUmZVcEt4ZW8wYmpaU1g4VGFRdl9pMnhlTWhjZFBXSndrTjNrNXlveGJFLWpHSFYtbENXY3I1MXJtYlNId2JUbkdSOXVnODZ2X2czYWxOZHphZDhYZlFhT0hSMWZ3cGxUUFBRamhLMURQeUlDaUR5Zkx2SmFtQTFiMFQxVktKbm1IRXkzWEpBaTdHNmpVUjAtUVBUWlI1VFpUc2ln?oc=5"
         }
       ]
     },
     {
       "symbol": "AGLT",
       "name": "Agility Robotics, Inc.",
-      "price": 15.04,
-      "change_pct": -5.14,
-      "change": -0.81,
-      "volume": 3926179,
+      "price": 14.71,
+      "change_pct": -7.25,
+      "change": -1.15,
+      "volume": 6966167,
       "name_zh": "",
       "spark": [
         15.41,
-        15.235,
-        15.25,
         15.26,
-        15.275,
-        15.41,
         15.6528,
-        15.59,
-        15.725,
         15.6845,
-        15.4001,
-        15.53,
         15.135,
-        15.3178,
-        15.2393,
         15.33,
-        15.2,
-        14.955,
         14.97,
-        14.845,
-        14.95,
         14.825,
-        14.875,
-        15.07
+        15.08,
+        15.095,
+        14.96,
+        15.065,
+        14.96,
+        14.86,
+        14.86,
+        14.91,
+        14.721,
+        14.85,
+        14.7957,
+        14.66,
+        14.74,
+        14.72,
+        14.7395,
+        14.68,
+        14.7591,
+        14.655
       ],
       "news": [
         {
@@ -621,97 +754,263 @@
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZ2U1ZlEtbmZjR0VTVUxBdnl2cG1TSi1hc0xkYmF6SGtqMTU2LUtWWUlpYUVmdElGb2M4MF9fenBaS0RDb2p4aDV4UGNCZw?oc=5"
         },
         {
-          "title": "Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened - Yahoo Finance",
+          "title": "Agility Robotics rallies 21%, extending its monthly gain (AGLT) - Seeking Alpha",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmltbFg0dHl5X1VhU0gzRjFtbEo5djY0WVlwM3ZxS2tOdEdqd3NhMHViTEtKZXF0Z0NNM1pSdHdUUTNfVjU2N3dfeE13N0FGTnFUcFE3LXlpX09RUDJGREQxbDRqZndOMWFTY09wLUVlRXliaHR1OGJ5TDZ6ODl2MzJEcVRDRHI5ZGZ4V1BSMV9OQXlIS25KRHQtTnA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHRkdE1QWXd0NXVnMlhwdEtsUURva1JtWG5aQ2hsV3dWclNkUC0zWkFUSVZSQS04eHdzTjhVTlZZSFJHTjF5RlRfdHp5QjVEemw4dVlQUDUxQkNwUmIyM2FMakFGaWpLTlJzUGZHUTRvMnJhLVhCdXVhTi1RalVuUzhGUk1IV3gwUWExQXFEbmxlUE1nbVZR?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "GLXY",
+      "name": "Galaxy Digital Inc.",
+      "price": 9.98,
+      "change_pct": -6.29,
+      "change": -0.67,
+      "volume": 5865051,
+      "name_zh": "",
+      "spark": [
+        10.94,
+        10.79,
+        10.635,
+        10.6,
+        10.435,
+        10.395,
+        10.3201,
+        10.28,
+        10.285,
+        10.29,
+        10.2778,
+        10.3,
+        10.25,
+        10.2101,
+        10.13,
+        10.1,
+        10.065,
+        10.11,
+        10.09,
+        9.995,
+        9.96,
+        9.945,
+        9.955,
+        10.005,
+        10.02,
+        9.96
+      ],
+      "news": [
+        {
+          "title": "Why Is Galaxy Digital Stock Falling Monday? - Benzinga",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVi12UENDRndUbUJxTm9WZ2I2YXpMaEtJeWlXVEotbGFJRmtmNllST2hpYjNZZmlZbWp6bUlLb0gzRjFfU1FPY2xWTGM3ZXFXV0ZzMENfZU8xZVc5ZVlQX0N2cEhzR0duaVdnYUttU0d3UWNjVUg0S0NIRjRMc3lTUWJwU3c4ajd5OFZhUHMxdFh6VjZLR1NrWXFtcFdDbDNwUE01NlFn?oc=5"
+        },
+        {
+          "title": "Galaxy Digital Paquette Has 47,860 Shares Withheld for Taxes - StockTitan",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUmc4TzlyN3Iydl8tdGF2d2tHaWowcEVOMmVTVXZuaWZiR09NMkdWbkVVdEQ0TUExRTJGcjl6bEdlVkVOLWpoWkQ4YzBoT1VhWXpxWHFlZUZjNHFHa0c3MzdLQnJuVkU0bkw0dGt2bmtocXlGWGNXbHdEQkpiNURoRUZVMTUwaVhOOC13X01aMURtOWlwcGxOTUFzUTdZdHFJNHNkNjUzYzdtQUJ6a05lMG9B?oc=5"
+        },
+        {
+          "title": "Why Is Galaxy Digital Stock Falling Monday? - TradingView",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUM2WHF4LXpISzFRSndFdlktOTBXSnNpc3d0WHB2MnlJeEd0bzhlekgwdnhxYlpteDRYalNPeFhkMGVxTDdDSXdDOW0xejlOMVVvRTY1VUJEdmhSTFMwajZod3FXNTNJVTdjVGJpV2EyTmh1NzBKRWtfSWZZU2FLQWVOMHJRZFZQWUhuR2I4OXo4emVXb0N6ZnRCaWZVTU9CN0Rz?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "CIFR",
+      "name": "Cipher Digital Inc.",
+      "price": 6.85,
+      "change_pct": -5.91,
+      "change": -0.43,
+      "volume": 37707660,
+      "name_zh": "",
+      "spark": [
+        7.57,
+        7.3481,
+        7.275,
+        7.175,
+        7.1101,
+        7.0791,
+        7.0105,
+        6.955,
+        6.975,
+        7.025,
+        7.0101,
+        7.065,
+        7.045,
+        7.015,
+        6.9399,
+        6.94,
+        6.875,
+        6.91,
+        6.8699,
+        6.805,
+        6.775,
+        6.825,
+        6.835,
+        6.85,
+        6.885,
+        6.86
+      ],
+      "news": [
+        {
+          "title": "Cipher Digital Inc. (CIFR) Is Considered a Good Investment by Brokers: Is That True? - Yahoo Finance",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXhxV29Db2VFVGg2dmRZS2U3Nk1TSlFwSUwxTG51ekk4LVJHcEliR04tU054eDhSNDFvWUdfZm5Cbmw2VndMeW9sdE5Vb2hCb2VRdHcybkx3YVBjR1hCb3Z1UTRTMVRWNVA4eXQ5blBoRE93bVFaWUEzVGN4Rll2cDZqQ0V6WUZJOEpsR3ZlVURyX1dHMXhrdTZ1MFhXOUNK?oc=5"
+        },
+        {
+          "title": "Cipher Digital director sells $149,075 in stock By Investing.com - Investing.com South Africa",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHNrZjNFQ3hpejVuRmN5VmNZMEszSU82b29vOVQ1MTNRaXEwenRza0dHU1ctQ2FvUEVfcDROSkMyQ05pc2o5TUFXSWVaT2NrUWIxX1lScmpjOVVDS0JibjFGYzhqZldKQ18wWXU3TmJJQmhQVnJENDNlamNfRTN4MzJwQlQ5dWY1N3dyS1I0TXZoeThfUGtLcDhlcDA0Y09FRHpxdXFEVlNUdw?oc=5"
+        },
+        {
+          "title": "Cipher Digital drops 11% as peers also come under pressure (CIFR:NASDAQ) - Seeking Alpha",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMU5JRGRlcllZVHhVOS1rQjEwYXc0WXJOR1BqWkU0ald5cEZNSWpwNjZQdnR5djRCdEgyMl9XTFRHanNmYWUxUUJrUXN6RXVOTkFyZEdXakdmS25WYWtGUElxby13QWE5MVozVWJ3YnNFbnJ1Mk9CWWRCSU5GaFNWcUQ3MEdGb2JOQkhSeFYyRFRzSmJsZllVS0x4a3VGNmlQZkpfM3NB?oc=5"
+        }
+      ]
+    },
+    {
+      "symbol": "BILI",
+      "name": "Bilibili Inc.",
+      "price": 11.64,
+      "change_pct": -5.37,
+      "change": -0.66,
+      "volume": 5033563,
+      "name_zh": "",
+      "spark": [
+        12.035,
+        11.97,
+        11.935,
+        11.815,
+        11.815,
+        11.825,
+        11.785,
+        11.83,
+        11.815,
+        11.825,
+        11.81,
+        11.8325,
+        11.81,
+        11.815,
+        11.8,
+        11.7916,
+        11.745,
+        11.735,
+        11.745,
+        11.73,
+        11.695,
+        11.695,
+        11.71,
+        11.7,
+        11.685,
+        11.675
+      ],
+      "news": [
+        {
+          "title": "symbol__ Stock Quote Price and Forecast - CNN",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNDF0WVV5Q05CNmlvZWZlX1d4Z0NBSmJQTzhhYzF5eGZpTXlQbURhdlBzZjdCd1l1LWlpWDZBZkNGRWpOd3c3cXpWVTU1cFZm?oc=5"
+        },
+        {
+          "title": "Bilibili (BILI) Loses Steam Ahead of 2027 - Yahoo Finance",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNScjhCa21aS191TUxYTUR2Q19XeDk0V0xYR0NjOEN1Z0ZnWW5RcHFLZDIzNlBVNm8xN29wd0tiWHNrM2dZWkRBbGdKMm1ZcUw1OXdaTkZ5VFU5UHY1b1VJRjRFSXZhOW1icVRxUWNCWVR1b0hfbkdCNVhva0VMSjRfZGp4djRxbTdaUF9Kc2t5dHF3QkZQa05mc1A?oc=5"
+        },
+        {
+          "title": "Bilibili Inc. Announces Grant of Restricted Share Units - Nasdaq",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmd1OElhTHhtRjdhY25LcnFzcS1xTXYwWEE2RjAyRG1NQ3JuZ1ZfSmwtN2FIa1d0RkFIU3hBMDBITTBNSUhYSUhTblpaYm1yTXhiTnNUeVd2Y3RFMjlWS2R2dThSTXBMRC0wN3pXbEh6amZqclpzWWx5WF9NWC1VLXY3T3RPX0hRa1Jv?oc=5"
         }
       ]
     },
     {
       "symbol": "ALAB",
       "name": "Astera Labs, Inc.",
-      "price": 198.22,
-      "change_pct": -5.09,
-      "change": -10.63,
-      "volume": 967853,
+      "price": 197.75,
+      "change_pct": -5.31,
+      "change": -11.1,
+      "volume": 2874236,
       "name_zh": "",
       "spark": [
         204.54,
-        202.8,
-        201.52,
         201.43,
-        200.9275,
-        201.595,
         201.92,
-        200.76,
-        200.3888,
         201.15,
-        200.865,
-        201.3934,
         200.66,
-        200.75,
-        200.5,
         200.28,
-        199.675,
         199.84,
-        199.84,
-        198.85,
-        198.1,
         197.99,
-        197.82,
-        198.0801
+        198.05,
+        198.97,
+        198.0,
+        198.68,
+        198.96,
+        199.5932,
+        198.885,
+        199.1,
+        198.6,
+        198.56,
+        198.35,
+        198.42,
+        197.73,
+        197.68,
+        197.5,
+        197.61,
+        197.67,
+        196.455
       ],
       "news": [
+        {
+          "title": "Astera Labs Stock Slides Ahead of New U.S. Chip Export Curbs: What's Going On? - Benzinga",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQblhWd0M1bUh0eUlnNkFMRENIazNPZzNEMmxnWTVWTks0cC1LTUUtYzZ1akVYMGRaUEVIYlhlbUlQNENOaU5OOF8ycFdEb05DOGdKUjBGRFNNLUc5YTFzN2kwYlpzaHRkUDBpczgtSVcxdU9CYS1Ia2dQQlNCd1lSZHByc2ZhTGMweWhLdkNfaXo4RURKaE1ZcGo0eWV4RDdqZWVPWDdNRXZDVkdJQ1BHb0oyR3lhekYwOVpQZ1Y3dE5WVlMzaUt4cUxKRXFFTm8?oc=5"
+        },
+        {
+          "title": "Astera Labs (ALAB) Down 5.3%: GF Value $484.38 vs $197.75 - GuruFocus",
+          "title_zh": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qTVd1bXZXVnowM0hDQUdORDVTbzNGRGhzLW1LTEFvNTFEeG9tTHo4UHg4NnNaU1JvWGZ0VERwcDBoQkw4R09NTEJ5d0dTS0U?oc=5"
+        },
         {
           "title": "What Makes Astera Labs, Inc. (ALAB) a New Buy Stock - Yahoo Finance",
           "title_zh": "",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWDJQcWtwYlZpS182ZThiSkFpaUQ3QlBjaGJNY0FvS1Fjbk1TTUV1XzVMdEtud3R5VnNhTWJpNjNEREZoQXNHVmtmcjhtdFFYdWl3bGZuWnB1blVrTjNVdEt1dWtCM3hsZGc4QjQxYnpDMjdmZm1JaWhZaS1TTHd3b3A0R3lIb2pZc25hSkRlRzlOVjZLRkE?oc=5"
-        },
-        {
-          "title": "Astera Labs Stock: The Selloff Is Silly (NASDAQ:ALAB) - Seeking Alpha",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDhKekVDNWE2bXFBOG9aQUxhSjdaYTFEU3RJaDlxOV9zck1fdXdvSTZsQ1ZMSW9aM3JIOUJNMVZLR0p4REdoLWNId1BDdlN0RkNsQzJjcGVmZkp0R0p4XzM3czMxQXRNTTV1U2hkYW1VS0JSdkg2UGxJSjlSU2lnR1dxNEFQZw?oc=5"
-        },
-        {
-          "title": "ALAB vs FORM: Which AI Infrastructure Stock is a Buy Now? - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLW1Oa2RzRWVVZmR4dkNuQTVfTVIyX2Y0d21tUHVVQVNsWThyQ3pNdS1CUXhucThVLWFWS0Y5MnRNbkxnU01QUndUd2JlQkkwVS0wcEpEa0I3dE9uaUNhTUZDTTBFUGw1YTBOMUdHMF8tOUV1TmNtZUM1TXZWbFduc3cxWHFBYzJVY0E?oc=5"
         }
       ]
     },
     {
       "symbol": "SITM",
       "name": "SiTime Corporation",
-      "price": 150.22,
-      "change_pct": -5.02,
-      "change": -7.93,
-      "volume": 282124,
+      "price": 149.89,
+      "change_pct": -5.22,
+      "change": -8.26,
+      "volume": 1044298,
       "name_zh": "",
       "spark": [
         153.89,
-        152.525,
-        151.195,
         150.675,
-        150.26,
-        150.6,
         150.37,
-        150.12,
-        149.85,
         150.38,
-        150.4662,
-        150.32,
         150.55,
-        151.43,
-        151.29,
         150.665,
-        150.07,
-        150.26,
         150.5199,
-        150.45,
         149.885,
-        149.885,
-        149.925,
-        150.2
+        149.9,
+        150.425,
+        150.025,
+        150.57,
+        151.1,
+        150.94,
+        149.94,
+        149.62,
+        149.07,
+        148.98,
+        148.82,
+        148.28,
+        147.86,
+        148.005,
+        148.13,
+        147.73,
+        148.85,
+        148.85
       ],
       "news": [
         {
@@ -720,320 +1019,68 @@
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRG9lOWhwcWs1ZnJESjVNVWdZVldSaW9kR3ptV05ZWWZ0eDRjQi1GaXU2LVY0Z1RGd2htSV9DNHBoXzZRWHY3ZUZUOG9KbXVlbXk0cTh2TkZvNDRPNEtjX3NvLTFxM3p2Z1FQMjJ2amNKZG5Fa1BtQl9LZTBnRjh3RXFzSXpVWTRjU0F1aWVNYlZ1b1V4TS1OekFpWVBIR29tWjRQUjJ3?oc=5"
         },
         {
-          "title": "SiTime Corporation Reports Amendment to Certificate of Incorporation and Forward Stock Split - Nasdaq",
+          "title": "SiTime Falls as Chip Stocks Weaken and No Fresh Company Catalyst Emerges - Quiver Quantitative",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkYtU1p3WURURmNXT1lvR3RBUnd3SGd0bkNVNlJpZlhiNmZFYWUtdThPeHFKVEVETnZXc3NKU3Y1c3ZIMFFTaC1BNXFvOFlNQWVEOUtaNWptU2t5Y2N4alpxaE5TWHV6LWc1NTNyS1prUDRHSlNHcnhPZEtlTzhCQjZycDBaVThfdGtPM2FqVGFjUm9XZ3h6cjFTQ3IzT25YS2M2UU5WVWp4QzF6OG1zc0ZYX1cyRGtib0E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWl0RVR6VzhONUdxS3dfTzVBWlIwdnAyZnlrODgxR3lBcmpScW5uaks5R2JDMGZLdVFQVlE5aU5TWlRRQk85N084NjFNNzNSSndRdGxJNG1UUjJkX0R4d0txRDVGeFpUR21GcmJKRkxGZDdUbl9kaUJCdjdDc1RPR3ZtQ0JNRHN1TTBYYTZORktCdEhiSWRCRUl6YVlvMVdoZ0YzSnhCLXM?oc=5"
         },
         {
-          "title": "SiTime slides almost 7% amid broad technology-stock decline (SITM) - Seeking Alpha",
+          "title": "SiTime Engineering & Technology EVP Sells 504 Shares - StockTitan",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNERYVXBUcjVub2NMTHRlLWJTYnk4X3BISjdTNFg4eHZkSnpHYlN1aVNoX3VRSEc2T1ZtMEdpd3FpSnVGZUZMRGhMbFZKTE1RTFZadzUzT3FtWVJQbHNFTFVTblFTb2poLWllTzFRREM5RXM2bDlTNkdfZGl0ekZ6cFVsc0NmNnc3S09Scm5WQWhfZlFRM3Y3eWpsa08?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY09McG5veUpMeVptdklSZTEyYWtjem5ER0VhSW5FQ2tjcHktNHRnYTF4LXhrWENvalowYzRqOUlvNlhDSEd4REp3YlFIYjhacUFkT0ZXVUdNUVc3N01MUGVfb3JPejF1dkFkVlYyb3RfbUdsTllXMUN5YUk1WGwtOThYRWc2cnkxaEljVVlKWDk2SE01bXhlU0c3RUtNUjRWcHp4eUdXQ24yZw?oc=5"
         }
       ]
     },
     {
-      "symbol": "AVRX",
-      "name": "Avere Therapeutics, Inc.",
-      "price": 24.62,
-      "change_pct": -4.81,
-      "change": -1.25,
-      "volume": 258594,
+      "symbol": "BLSH",
+      "name": "Bullish",
+      "price": 23.97,
+      "change_pct": -4.65,
+      "change": -1.17,
+      "volume": 1537190,
       "name_zh": "",
       "spark": [
-        25.5,
-        25.59,
-        25.53,
-        25.455,
-        25.325,
-        25.47,
-        25.47,
-        25.47,
-        25.47,
-        25.145,
-        25.26,
-        25.06,
-        25.29,
-        25.24,
-        25.2,
-        25.0,
-        25.0,
-        24.625
+        25.095,
+        24.99,
+        25.005,
+        24.75,
+        24.55,
+        24.62,
+        24.6,
+        24.435,
+        24.34,
+        24.355,
+        24.36,
+        24.495,
+        24.3,
+        24.29,
+        24.195,
+        24.135,
+        24.14,
+        24.265,
+        24.325,
+        24.25,
+        24.305,
+        24.3628,
+        24.425,
+        24.44,
+        24.38,
+        24.22
       ],
       "news": [
         {
-          "title": "Avere Therapeutics (AVRX): Amendment: New insider Hansoh Pharma... - Quantisnow",
+          "title": "BLSH | Bullish Stock Overview (U.S.: NYSE) - Barron's",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelptMktvcWZySWI3WEZNYmp6XzJRS2R3WUo4NkhxaVFXVVVqemk1ektIT1UtSy1KZFhkSjRRNmR3TlJ1Q3Q4S2JPRU8tV3Z3dTkyQWFjSG91WTRaZXBVSm5ncXJyR2VmTnRpbnF2OGRwUUo0cnBFdDBxdC1CTVJaaVVVVGI2QVhsek5saC1GcjVfbUJ2RERGaHVhUEV2WjlObTV6blNSeEw4OVJhN3ExNzVfWldhZk13?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyVjVieEtSTDlmMnp1dHJ6MXh4aTUtRnRyYXpmQV81cGd2UGpZSGh2S2FQcnB1SFFQbFA1TWJISVN4UzhxN3MzQVJDTEkzYVJrVXBwVTFudVRqNFU?oc=5"
         },
         {
-          "title": "Avere Therapeutics, Inc. Insider Trading Activity - StockTitan",
+          "title": "Bullish (BLSH) Stock Fair Value Falls After Analysts Cut Targets On Crypto And Equiniti Risks - Yahoo Finance",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUhjd253d0tRX0toQmhyMk1FbnZhZzNqRjRzYW1QcGlhOGk3Y0EwNGNvLXlRWDRYT1duV0lBSmR1VnRxS0RnMUhGQ0IzM1g3YjlLZGRvT080dU8xZ0U2Z1EwNmp1VHBMQUwxN1lNeUl5aTBfaEo0Z0J1R2VmNW5qMjFyNGktSnA5d3BzakJOeHVKY1ZVeDVlUVhkaHB0UDhKTjRMUU9pTjlmeng5MG5DYkttQ1FScm8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbXVJNDNfOEFOWWZ0NWZXNTk0clh4M0FnTUJjQ3pielN2MHFYSHMtWkx2ZG1YTUhlTC1GZnQ0Zkg3dnEzbEZiOW44TGZfNVpVLWVzRnFlcWcxdHR4TXkxd3lRdGFBUzB5WEpUTGNIM2xJYm82NmxjY0MzUTdVOEFuTG1ULTUwM1RoWFZDaDh3TlJDMkVjcU5EcjJR?oc=5"
         },
         {
-          "title": "AVRX: Avere Therapeutics Inc - Balance Sheet - Zacks Investment Research",
+          "title": "What Keeps Bullish (NYSE:BLSH) Under Pressure Before Its USD 4.2 Billion Equiniti Deal Lands? - Kalkine",
           "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RUE9kcTlxU1JXZE9qei1yN2x4WmlJYXc4MWdnZ2Nrbm95NjFfUlRTVlNyS2Y3S3lPMFRidTBkMzlhM1MzRFZraldaMkJxaG52d2VOUnVtMFNsVW90c1lqVU9n?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "FIGR",
-      "name": "Figure Technology Solutions, In",
-      "price": 25.04,
-      "change_pct": -4.21,
-      "change": -1.1,
-      "volume": 901181,
-      "name_zh": "",
-      "spark": [
-        26.305,
-        26.2015,
-        26.06,
-        26.01,
-        25.92,
-        25.79,
-        25.705,
-        25.633,
-        25.58,
-        25.47,
-        25.32,
-        25.39,
-        25.225,
-        25.37,
-        25.26,
-        25.21,
-        25.0,
-        25.07,
-        25.12,
-        25.2535,
-        25.1651,
-        25.07,
-        25.03,
-        25.065
-      ],
-      "news": [
-        {
-          "title": "Figure Technology Solutions (FIGR) Stock Looks Fully Valued on Current Earnings - Simply Wall St",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWTNIeGxzVW00UVhqVXg4VHdpcEhXRnA4cm5uNkxtMEo4MFduVExrOE9FRGVNWms0bmxfVUswVm1HdW9jczhfN0pCRk5JbHJFSnRXR1AxYTVpTUNOakFZTy1YelVsazVyTjhTNzZyMFAzQmtVUHRjREMzdmFkZUxuTVhJX2JSdGpnaC1ZT2ktQmdfRm1pTlJMdi0xTC1CU3lGSU9ldGRpUkFOQUE5bXJWdHU0MjB0eGZQMndKX25Kb2ZsODBEWFY1UEZwM1BJRVl2YUp1SWZjR3VCbjI5WXJqVHN0WVppdTNDM1dCZEx1V0VrZw?oc=5"
-        },
-        {
-          "title": "Figure Technology Solutions (FIGR) Stock Looks Fully Valued On Earnings Pressure - Yahoo Finance",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMEY5SjFkVWNfdFRKQ3FrV0dXWDItLS1vMW10Y19VOVBXRDRYZXpSMHRiNzRGWl9TSVg2QkdNR1BGdEhpcDE5NlpheGtoR2Fua282MG1jSG5EZHhIc2xLRlpIUXQ4VE10ZUg0Z1dlU2VHamVJMEZkQ0lUb3U2S2JTU1JiSFh6VVVxQVg0OVJSbXNXQ19BVURpcVBGajVNZ3RPZXVwNlRR?oc=5"
-        },
-        {
-          "title": "Figure Technology (FIGR) is a Top-Ranked Momentum Stock: Should You Buy? - Nasdaq",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTBIRml6WUJkYTZNenVObllmay1tQVpiQmlSTEd6TXNlUmdFV0UtQ2FiY0cwaGdsVDM1OUxKUGhTT3J0bkp3bDBtTnlndFpQOTkzRUcwYlV5MUlXUUREX21HWF9icEdSem43MlNzRmJzZzVwUDVrcjRqQU1EdjU5NnhHbWhmQWlLR2lNVzRCc0N1YXJkd09YcHlrcw?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "CDE",
-      "name": "Coeur Mining, Inc.",
-      "price": 11.69,
-      "change_pct": -4.06,
-      "change": -0.49,
-      "volume": 4754439,
-      "name_zh": "",
-      "spark": [
-        12.05,
-        12.005,
-        12.025,
-        11.98,
-        12.025,
-        11.9815,
-        11.96,
-        11.98,
-        11.96,
-        11.92,
-        11.865,
-        11.9203,
-        11.87,
-        11.89,
-        11.87,
-        11.865,
-        11.865,
-        11.83,
-        11.805,
-        11.8201,
-        11.775,
-        11.765,
-        11.715,
-        11.675
-      ],
-      "news": [
-        {
-          "title": "Coeur Mining, Inc. (CDE) Stock Forecasts - Yahoo! Finance Canada",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX2FTRXlXUWRwbzNhYW53UlF6b0lXMHhpazE0bDFQYzJjVUtrMVZTcVdEYnFpOVdiZERBaEd0cndEZHJZaEhpeXdwRWV6YkNqSGJkOEltWV96LW1uMVA1VGFiY1hyNy1Qam1RSFVPb1ZlLTRQdUprVnlWR0YzRzkwd3hTWlVNNDYxSi1GdVMtOVR5azQ?oc=5"
-        },
-        {
-          "title": "Coeur Mining, Inc. (CDE) Presents at The BofA Securities Leveraged Finance Conference - Slideshow - Seeking Alpha",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLWFpamZ6R051Z1JMT3J3eDJQVURVSUU0QjVQS0Q5ekNsd21jdE9zR2FQN0t2LVZLZ1ZPQjhubFFFN0N0NEg3eFR5a2dsaEpMV2pIQUMtMldLZy0xYThYbTd6YXBMNHF4bW12aGZLSFBPbGdlS096Y2J5WkZKaWdYY2lYaHJmUGIzU0dXR3ljaUMwa2JyOGhiRFhxTUpIelhnTFNSSFRVYUNtWEx4ZUNnQ0hoNEJFZXlfdGtYVDVnWGN6SEQxMC1MSWRNMUQ?oc=5"
-        },
-        {
-          "title": "Coeur Mining, Inc. Market Cap – NYSE:CDE - TradingView",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTkNqUXZlNy1ranVWdC12TmVPZFcyQ2hraFhMd2ktc2UwV083ZUpUcDk3endtZkRLOGZuNmdKbXFaTFN2OUc1RGhpRTJ0bWZtdGU4OGRkWW9RRGxkcnVFb1VJTUdMX3lSQkNhTkx0QWVoY2FBR0E?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "MTSI",
-      "name": "MACOM Technology Solutions Hold",
-      "price": 230.31,
-      "change_pct": -3.91,
-      "change": -9.38,
-      "volume": 221360,
-      "name_zh": "",
-      "spark": [
-        230.16,
-        229.2,
-        227.445,
-        229.54,
-        229.28,
-        230.275,
-        230.6394,
-        229.11,
-        229.12,
-        229.2,
-        229.38,
-        229.564,
-        229.635,
-        231.31,
-        231.54,
-        230.425,
-        230.1,
-        230.67,
-        230.5,
-        230.23,
-        229.57,
-        229.9,
-        230.02,
-        230.315
-      ],
-      "news": [
-        {
-          "title": "MACOM Technology Solutions Hold (MTSI) Stock Forecasts - Yahoo Finance",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObE5tNXA5S1JkdF9Jck5CNUJQUkRfdU1MRlNRb2FxSlNfUUhJaWc0UzduWHJNcGF6ZExhQWpiNnVZUDE0cHBTdG16OVVqWG5xdmlJc3g1SUt5eUg5SGQzb2pLYk4zYmdsOWpyS0hpRFVPZXFiQW1oaEY3WW1YNDhLaDhzTExfZUhmTW54OW5IVQ?oc=5"
-        },
-        {
-          "title": "MTSI News | MACOM TECHNOLOGY SOLUTIONS H (NASDAQ:MTSI) - ChartMill",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44OWNZWmFFZUFuVFIwZ2trMXJsakN6V2NGYWRNeWtZTE9janRLMDZqRGYwTUdJLUxDVWlhMTBoVHVvV1Z3Vk9EMFdTXy1YQUFFSTFhamozb2NVOUE?oc=5"
-        },
-        {
-          "title": "MACOM Technology Solutions: The Price Already Pays For The 2030 Ambition - Hold - Seeking Alpha",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2M1YzAzUkpRRS1RQUZBM0h4RXBPV0hUWUtYOXg0ZnJ3OGhzWDJIc3piVDdEQXlaOXlCMVlzYWNoa2ZrMGh3Rl9henJVSnJjbksxa21JRjI0cFpsd2NncG9XLXMyQThPV0F1VlVfRlBpcnl5a1lCU0FhZWJBNXJsX1J2Z25GYWZfbFhuMTU0Vjl1UlR4MHRYaG1pZTczLVBxZnI1eENTWUdzMHNkc2FXNmVZNVRVMHBP?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "BILI",
-      "name": "Bilibili Inc.",
-      "price": 11.81,
-      "change_pct": -3.97,
-      "change": -0.49,
-      "volume": 1808221,
-      "name_zh": "",
-      "spark": [
-        12.035,
-        12.0113,
-        12.01,
-        11.97,
-        11.985,
-        11.96,
-        11.935,
-        11.8701,
-        11.845,
-        11.815,
-        11.815,
-        11.855,
-        11.815,
-        11.835,
-        11.825,
-        11.825,
-        11.85,
-        11.805,
-        11.785,
-        11.8054,
-        11.805,
-        11.83,
-        11.845,
-        11.81
-      ],
-      "news": [
-        {
-          "title": "Bilibili (BILI) Loses Steam Ahead of 2027 - Yahoo Finance",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNScjhCa21aS191TUxYTUR2Q19XeDk0V0xYR0NjOEN1Z0ZnWW5RcHFLZDIzNlBVNm8xN29wd0tiWHNrM2dZWkRBbGdKMm1ZcUw1OXdaTkZ5VFU5UHY1b1VJRjRFSXZhOW1icVRxUWNCWVR1b0hfbkdCNVhva0VMSjRfZGp4djRxbTdaUF9Kc2t5dHF3QkZQa05mc1A?oc=5"
-        },
-        {
-          "title": "Bilibili Stock Price Forecast. Should You Buy BILI? - StockInvest.us",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14T3FoZ1dyX2NEOElVdGR3cXY3NEJBaHQ4dGtKM1pPUDZqMFViY1Y1TU53UkJaVlJoNWhrNFJBaGlMSTVoejMtZQ?oc=5"
-        },
-        {
-          "title": "Bilibili (BILI) Down 8.1%, Now Undervalued? - GuruFocus",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tOFZuN3Q1RjAxeThMUkhoSkR4ZXJRRFRqM2xYem4zN2xjYldyR0JnZktyWnF5eTRiWXJXVUFiVmRfdGRCNTZZU1FMSnpJams?oc=5"
-        }
-      ]
-    },
-    {
-      "symbol": "CRDO",
-      "name": "Credo Technology Group Holding ",
-      "price": 89.76,
-      "change_pct": -3.84,
-      "change": -3.58,
-      "volume": 2194219,
-      "name_zh": "",
-      "spark": [
-        91.79,
-        91.7099,
-        91.19,
-        90.44,
-        90.4919,
-        90.515,
-        90.64,
-        90.22,
-        90.025,
-        90.375,
-        90.01,
-        90.2,
-        90.315,
-        90.6031,
-        90.27,
-        90.23,
-        90.27,
-        90.235,
-        90.14,
-        89.98,
-        89.73,
-        89.63,
-        89.65,
-        89.77
-      ],
-      "news": [
-        {
-          "title": "Credo Technology Group Holding (CRDO) Stock Looks Cheap Relative To Fair Value - Yahoo Finance",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV25uMVBOTmRlT0JfVWNMaHJZMFBGZ0swbWw1Z1pLWHBJRHNnelBhZjVTbThZYjdrSHpxaEpHME4yUm5jMGNSb0JpWU5ObXNZcm5NQ2JuMEVzSjdwM0FIeWxubmhOdG9qMlhXRnBnMnBGTzJOLWhVdzJNaHdNVWFnYnItalB1d1Nxbm9jZ1pwZ182X0dYajBLa3dfYXhaWXUzeUE?oc=5"
-        },
-        {
-          "title": "One Small-Cap Stock That Could Outperform the S&P 500 Through 2030 - 24/7 Wall St.",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV25kQ0x6NDVQbm5MbGNUTWpYdFhsUDNrZE5hRDV1dmpEX1dhYnJRR1Z4Q2hJX3lJalN0dE9YMUJWUmxiVWN4ejhMeVA4UTVLS0ZEQWd3OFFvRXBTNkdIbzhDUllsQmFJSWMxT0ptM2RWUzRSNGUyZVB0TGVNVzFjamh3aTg5QTM4b01hUDBrSEtTTEJZT1Zyang2RnhCNHg0aXVqeGpOWjZ3aU9GSzEtUVA0ZmtpRkYyZ2NDOGdHNktYY3RqSW1TUkJTbjhkcU00WkJDTEJyeEM4MXBH?oc=5"
-        },
-        {
-          "title": "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders - Simply Wall St",
-          "title_zh": "",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3VkeWFvZklNaGY4QkgwQjlDcXhCS296NmlvUENDOTcxcWlsTGREYmtqRzRSY2NKaTJ0eDExZExrZHpIdllwTUpKMm43SnItZ2VrYlFGZk1GRHROdDItRmVMT3hYUXVRS01ESGRIWG1OWDdrQ0JfNFZfLUhpQ0dYRG5GdnJQSmNUazBDeW9OWURnSmt1MG51RHhlUnlncHBZSnVjWjZULVRxQk02OEIyTXhWbWVBanVEQnRLUmtwcnVpa2poWG43Zk1kQTllQ1dQUHA5d3QyRG9CNTdQVzBnYkQtNVhOSlhaeHRj0gHwAUFVX3lxTE93QXctSi1KbjlYZXRHNmlIeUtRbkctd1E1TWVCNG9tV0xFTkRFODhLdGpNYmljS2VCXzlicXlwa05NdWZXYlpuSFAzc0FWZ3I0QkdJVFRjSW8wT3JzMkVVN3VoZHA4TWxJc2NBaFJaX3FjSzVVZ0d5TjdIQkRxdkJmQ2x4QVRHbkdvMXZqMXhXM3lHaVI5RnZ0Wjc1amdKNkFMajhQbXJLdkN2ZkdPWExpdDgxVXFZTTdsOWF6Nk1yZ0stamdIanlnaUY0UjBueXZmaE1jamdubGJ0VHBSRHlrdmQydjhibUtYNDVEZXE4WQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHlsdkJLdnpZU3FCZHhhenRzZ3VNQUdhQlV0aU02QWh2VElILXczY2VkUzROMGNVZWVyN202LUhhZzBFRDAxUHNFMC1UZFBuaEpKVVRwdHkwS2pfXzh1VENITWdnSERDYWhFX1JqT1g5TmNMMUk1MTUwZkJ5X3lMVmFEQVdWeGJYTlBWWU9yYzZhUnRMc3pBZHRxU3NQd3kxUlRtdXZjdGZ0Q3d3QjlQWUw4eVhIQ1d1NWJHb0tWVEhlY2N1?oc=5"
         }
       ]
     }
@@ -1625,7 +1672,32 @@
       "change": -0.03,
       "volume": 2410300,
       "name_zh": "*ST亿晶",
-      "spark": [],
+      "spark": [
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.26
+      ],
       "news": []
     },
     {
