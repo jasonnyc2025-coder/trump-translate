@@ -1,5 +1,155 @@
 [
   {
+    "id": "7cc37ca96b20d2e5",
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "title_zh": "",
+    "text": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "zh": "",
+    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "date": "Sat, 02 Jan 2027 01:47:44 GMT",
+    "fetched_at": "2027-01-02T03:40:40.344508+00:00"
+  },
+  {
+    "id": "5e816c5979389e95",
+    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "title_zh": "",
+    "text": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+    "zh": "",
+    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+    "date": "Wed, 30 Dec 2026 23:13:14 GMT",
+    "fetched_at": "2027-01-02T03:40:41.300877+00:00"
+  },
+  {
+    "id": "b2ee60e9fe55fd52",
+    "title": "China's factory activity contracts for a third straight month",
+    "title_zh": "",
+    "text": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+    "zh": "",
+    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+    "date": "Thu, 31 Dec 2026 02:42:53 GMT",
+    "fetched_at": "2027-01-02T03:40:42.239179+00:00"
+  },
+  {
+    "id": "794f9f709977421f",
+    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "title_zh": "",
+    "text": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+    "zh": "",
+    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "date": "Sat, 02 Jan 2027 02:26:00 GMT",
+    "fetched_at": "2027-01-02T03:40:43.177751+00:00"
+  },
+  {
+    "id": "5f6db799b831afa6",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "title_zh": "",
+    "text": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "zh": "",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "date": "Fri, 01 Jan 2027 17:45:00 GMT",
+    "fetched_at": "2027-01-02T03:40:44.110959+00:00"
+  },
+  {
+    "id": "408e2bb9dfad428f",
+    "title": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone - Yahoo Finance",
+    "title_zh": "",
+    "text": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone Yahoo Finance",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmFRcUlxdzRhRlF6Zm90X19kRUFtQk9YSnBLcEZXNWR2SWlCZlhZMW9NMXNZOFJSem0xVllYQnVaTTlRUVRGZk50VFdKdVJHT2V5RkVTVnJDNEFJajN3eC0xd1AxT25TZkdCcUxUeU9GWTB6Q0hDc0N2N1Ytam1SLWxxSDQ0cEU4TGpOVUlsMUkwbDQwVW5wVG9PTVVPWU0?oc=5",
+    "date": "Sat, 26 Dec 2026 22:13:11 GMT",
+    "fetched_at": "2027-01-02T03:40:45.045684+00:00"
+  },
+  {
+    "id": "c88854c838cc8f7f",
+    "title": "China keeps disappointing even the pessimists - Financial Times",
+    "title_zh": "",
+    "text": "China keeps disappointing even the pessimists Financial Times",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzBGd0lfbVliVWF3SHBsQTUyVkxoMHBCRlpKNGVqZ3RHUzRBa2hwT1VwUGNTTi10eS1vbHhYTm0wbU1zRC1IcWw4S093ZHBTZjNyX09ZdGVraGpGMHlLejJqZmotSjFNRnBXS18ydHYza0wzNlI3cHFpOWZhbjNuaVhGb2M?oc=5",
+    "date": "Sun, 13 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:45.986628+00:00"
+  },
+  {
+    "id": "03b0750272808245",
+    "title": "Stock investors are giving up on China - The Hill",
+    "title_zh": "",
+    "text": "Stock investors are giving up on China The Hill",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXZNM3F3LWh3RVNKTmFNYndDcHA5c0pwNjRHazdLMk8wMFZNMVhuUzlSNTdmSjNXVWdRZzBJX0U2azVRZk4wSmhVdHhFUFAzamNHUkhLdnBIM0ZTSk1fbktWWUZYbkd5d3VWeHNJVmFHSWt1X3paaWtyVUMxLW1WVk5B0gGHAUFVX3lxTFBkSjhic0JKNFgxejJJVUtiRmk4RWRNTjR0c2kwVkZsTVhxTHplRHdNQjJDdFpRZUJjVGJscnFqUjViSXpjajhiMkNGZ1pGLXRPd3FONHpxNEdaaURtNVE3LUx5TGM1WHBqbElrUWdxY3NsNS02LXVPU29WRWlDeHRnZ1JrRWVyUQ?oc=5",
+    "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:46.931651+00:00"
+  },
+  {
+    "id": "4659439661feb704",
+    "title": "China's Stock Market Has Lost $2.4 Trillion as Investors Doubt Its AI Boom Will Ever Pay Off - Yahoo Finance",
+    "title_zh": "",
+    "text": "China's Stock Market Has Lost $2.4 Trillion as Investors Doubt Its AI Boom Will Ever Pay Off Yahoo Finance",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUZqZjNGcUJ3Z0d5RGdTU2d0ampyOHhnN1d2SGhsQWtJM0NNY29oSzVJSHl3MkstR1ktT1pxMFlSaWtWNUd3SGZjMHRla24xWXpkSmVUTXZpTVNvel9DaHVGc0ZYaFlRTVYwVkRka1lkdDBoZDNoSFVXOHZwcGpQa2djUnhRSGt2U0dUc3JkcUFQR0pUaGc?oc=5",
+    "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:47.869918+00:00"
+  },
+  {
+    "id": "56cd4a47fd5f0784",
+    "title": "China ETFs to Watch as PBOC Signals to Keep Monetary Policy Loose - Yahoo Finance",
+    "title_zh": "",
+    "text": "China ETFs to Watch as PBOC Signals to Keep Monetary Policy Loose Yahoo Finance",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEwteVNldXFzaGgxa05WX2xZR181QzNUU2o4eFlEaXNHM2c2YVhvSU5PWm5fbXlvMndrcGxaa2hUa3B0M2tpcE5rWEJoVjREN3AxeVJRckVsVU9OQTJlUVVUNndGS0JBQmt3WnAzR1labEg3MnpqUTFvdEFpRFBCVVZqUGZadDBkN3VGNmlKc2dFNzlVR2Vqa3J3?oc=5",
+    "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:48.813740+00:00"
+  },
+  {
+    "id": "a63a13e568ce4873",
+    "title": "7 Best-Performing China Stocks for December 2026 - NerdWallet",
+    "title_zh": "",
+    "text": "7 Best-Performing China Stocks for December 2026 NerdWallet",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raWRYMHpiaEt6dzBFYVA1Z1otb05UNlQzaV9JSVJlZ210T2IteDNqZ0ZLWG9tay1RdFVBcnNKeVRKRHFTVVdwRVdBSFpRVy02UndpY1ViVHlDYkpsWmJHVXN4VGd5UC12?oc=5",
+    "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:49.810402+00:00"
+  },
+  {
+    "id": "e1cee0790a65b2f8",
+    "title": "COMMENTARY: Xi faced Trump with weak economic hand - Reuters",
+    "title_zh": "",
+    "text": "COMMENTARY: Xi faced Trump with weak economic hand Reuters",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGtFWXlFUGpLMEp5SmZZZHgzbkRfSDJJY3g0YlJLeTJGRDVkWi1rQXBpUTJzMGp3WkJXMzZQVElGSWNFZHIxUTI4UXZLdGJjQWN4YVZhZ3BzTjZGWksyaUZFcTVpZjdoV2FvOVc3OTR1U3JOb24zOElNdC1kU3BHUnhITlg3SkFnMWpWQ2VKSE52M2ExWHJnQ01WS0RiSTJZT2c0QmoySjhfSkJFVTh4cnAxTEdVSmc?oc=5",
+    "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:50.746320+00:00"
+  },
+  {
+    "id": "e651ef5cf7ca6426",
+    "title": "Why is China’s stock market rapidly crashing? - Cryptopolitan",
+    "title_zh": "",
+    "text": "Why is China’s stock market rapidly crashing? Cryptopolitan",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vbVVzTTQ1a3ozYjkzODZBRzFLZEtnMUdWZHozRW9DMGp6WFdLYmcyZ2lraVExN2Q5cGF2bVhiRTlEM1dIMWppbk93M1kxLXZkX01xMzEtajVKazBvbU43R1FSd21PdkRMTUdJdXFpX0tSME9NMzgtRUp1blNaX0U?oc=5",
+    "date": "Fri, 23 Oct 2026 07:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:51.692587+00:00"
+  },
+  {
+    "id": "93acbd06eeeed74f",
+    "title": "China stocks could slide 15% before bottom, Morgan Stanley says - South China Morning Post",
+    "title_zh": "",
+    "text": "China stocks could slide 15% before bottom, Morgan Stanley says South China Morning Post",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDZTdjhVTDhkOEJ3c0RJdkVNYWprVmFqcG9FSkIzUDJNUlNjdXRZYzBzMlF0Y0lJb283VjNRNk9QcUtKX0tHQnRnODhBMnlIMWpGdlBCcnFlYlpSZ0VUZ0hPT1ZfSGVrRFVpYURxX2F3MzdDejlYbmdFTElvM1A5QkJWZFM4UnRNeE52VFVlUkNJcWpRS2dzcFRzVE9RRFV1enZVWUtVdTIwc21sTVJYMjRhMGgtY0xEa2JKclYydDZiVEt3?oc=5",
+    "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:52.632454+00:00"
+  },
+  {
+    "id": "1f0a6655420579c8",
+    "title": "China calls for party discipline to keep economy stable in 2027 - Nikkei Asia",
+    "title_zh": "",
+    "text": "China calls for party discipline to keep economy stable in 2027 Nikkei Asia",
+    "zh": "",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUIxcVFGaC1MOHVhemRvdkw3UmZqRnMzbndvMlJyMzl3WlBZSVJ5UVhqVVFXSk1qaE1LWDJJbEFPZEZIb09ZS0pKUXFqODZ6Zk82STJmYlBGdV96bHNfQ1pNMEhLLXQzMHFpOVF5c1RJSzRNd1NwVUxqLTVjS1cwOGotZ1NhYUprYlB3UkJaZXNCT0tOR3lmbld5cw?oc=5",
+    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2027-01-02T03:40:53.575447+00:00"
+  },
+  {
     "id": "3b2c39ab9003accf",
     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
     "title_zh": "",
@@ -848,155 +998,5 @@
     "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
     "date": "Thu, 31 Dec 2026 15:37:00 GMT",
     "fetched_at": "2026-12-31T16:42:48.855102+00:00"
-  },
-  {
-    "id": "c2ba3a22cbc0a546",
-    "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-    "title_zh": "",
-    "text": "Critics are raising concerns about denials of care and lack of information about appeals.",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 15:03:00 GMT",
-    "fetched_at": "2026-12-31T16:42:49.750334+00:00"
-  },
-  {
-    "id": "8d714eda23436074",
-    "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-    "title_zh": "",
-    "text": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 14:46:00 GMT",
-    "fetched_at": "2026-12-31T16:42:50.657518+00:00"
-  },
-  {
-    "id": "80bb001ee351b5ee",
-    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-    "title_zh": "",
-    "text": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 14:43:00 GMT",
-    "fetched_at": "2026-12-31T16:42:51.556690+00:00"
-  },
-  {
-    "id": "9cadc461829021e0",
-    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    "title_zh": "",
-    "text": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 14:30:00 GMT",
-    "fetched_at": "2026-12-31T16:42:52.457647+00:00"
-  },
-  {
-    "id": "030b761a122747bd",
-    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "title_zh": "",
-    "text": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 14:28:00 GMT",
-    "fetched_at": "2026-12-31T16:42:53.362070+00:00"
-  },
-  {
-    "id": "0937d3257c8d4821",
-    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    "title_zh": "",
-    "text": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-    "zh": "",
-    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    "date": "Thu, 31 Dec 2026 05:39:43 GMT",
-    "fetched_at": "2026-12-31T08:37:53.196222+00:00"
-  },
-  {
-    "id": "2f6d8490d2d5745d",
-    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    "title_zh": "",
-    "text": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-    "zh": "",
-    "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-    "date": "Thu, 31 Dec 2026 03:26:20 GMT",
-    "fetched_at": "2026-12-31T08:37:54.273277+00:00"
-  },
-  {
-    "id": "666998de9e39091b",
-    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-    "title_zh": "",
-    "text": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-    "zh": "",
-    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-    "date": "Thu, 31 Dec 2026 06:00:01 GMT",
-    "fetched_at": "2026-12-31T08:37:55.192099+00:00"
-  },
-  {
-    "id": "50e687291c2a2760",
-    "title": "As the U.S.-Iran war heats up again, these parts of the stock market and economy could be affected",
-    "title_zh": "",
-    "text": "Investors and economists are deliberating what the latest exchange in hostilities will mean for the broader economy.",
-    "zh": "",
-    "link": "https://www.cnbc.com/2026/07/21/iran-war-economy-markets-trump.html",
-    "date": "Tue, 21 Jul 2026 14:37:08 GMT",
-    "fetched_at": "2026-12-31T08:37:56.113628+00:00"
-  },
-  {
-    "id": "af33f8995f8b71f2",
-    "title": "Warren Buffett on the market today: 'It's tough to find values when everybody is preferring gambling'",
-    "title_zh": "",
-    "text": "The investor has been sharply critical of the stock market, one that he says is increasingly defined by speculative trading as opposed to long-term investing.",
-    "zh": "",
-    "link": "https://www.cnbc.com/2026/07/15/warren-buffett-on-the-market-today-its-tough-to-find-values-when-everybody-is-preferring-gambling.html",
-    "date": "Wed, 15 Jul 2026 15:08:40 GMT",
-    "fetched_at": "2026-12-31T08:37:57.035772+00:00"
-  },
-  {
-    "id": "14b7c34ff6b48f83",
-    "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-    "title_zh": "",
-    "text": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 05:01:00 GMT",
-    "fetched_at": "2026-12-31T08:37:57.953438+00:00"
-  },
-  {
-    "id": "d3cc97231a673c5a",
-    "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-    "title_zh": "",
-    "text": "“He has given them until March 2027 to move out.”",
-    "zh": "",
-    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "date": "Thu, 31 Dec 2026 02:00:00 GMT",
-    "fetched_at": "2026-12-31T08:37:58.870540+00:00"
-  },
-  {
-    "id": "4a20870329eefdd6",
-    "title": "Beijing’s unprecedented tone on stocks excites investors - South China Morning Post",
-    "title_zh": "",
-    "text": "Beijing’s unprecedented tone on stocks excites investors South China Morning Post",
-    "zh": "",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzdpbnBkUlg5UHJBTmRIWVhMSHZhOTk5cTRTSUI5dGVoMUNxMW1ZWkpKRlMwaFlsM0hGSzVlLWtYRmttZV9lS05XTDRKaU1wMnV0VU4wQk9RSS02TzRJeWpIVGZnN210R0xlRTZXSkdXLUMxdEp4d01XRDlYVmxVUDlqZEVIV1FPUFJPVmFIZk50MUU0RG4tRlpIS2l3R09wMkdKbWkycjVrUzloekVzbkhfcWUwZ0NmQy1lN0tRUkd0QlZpRUk4c0pLT29USUhucDJXVUtR0gHWAUFVX3lxTE5FZzNON1pQZTVJdlp3U3N0WWk5YWp4Si1LU09vNHZoS2VZcXZ1ZHJlMTdOalNRNnBtVUhwYV9JenZMRkNDZURBN0hUOWxFMzFaOXNRVWFlMFBadENRRFFhbTJPaHpEc0JWNjg2UUJqbmtabFYzcmMtb1RoUnVtVnRFVFF5STViM0FiRUlRVW1aZkFwTkhIOGozRkZMSXUtUC14ZHNvaS02bEh5emFyU1FQRGllM2VCN0NEYmhSTG94YUZRNU9hWGxMWUZfM1MzRmJTTUlxbGc?oc=5",
-    "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-31T08:37:59.788736+00:00"
-  },
-  {
-    "id": "6b1baf51141608c9",
-    "title": "Hong Kong market stuck on the wrong side of China’s K-shaped economy, UBS warns - South China Morning Post",
-    "title_zh": "",
-    "text": "Hong Kong market stuck on the wrong side of China’s K-shaped economy, UBS warns South China Morning Post",
-    "zh": "",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQS1EUEdyOTgzNU80YUtWbGVtZDAtNGNiSVhBYzBFZDdwWW1idlN6UEZlWGhaYkdHZDBGNjNkNU1aX3ptOFN4eVQzZHJ5NzF0RHRKeWdiaXpUUW9xZkd1a1ZQTFNsVnZfNU5lZE9tTVdhY3VvM0VHcV96eTltQjNmQ2V4aDBvbnF5SmxMSnl0eFB2YXRtUW5LT0g1ZlcxZHU2VnR2eHhtMnpiTFhQNVIxUHpPek1HTUVTazNzcnctWdIBvwFBVV95cUxPNHlkcGtrREswUzItMk1kTjBSb2ZqcEtTLVhSTEJwQjNIVTc1bzBzMTlZSHBFUmJKR2ZMVkdaWEZzSW85d20wYnNrQ3NVNTRSVnRqSVluTWRPREp2SUNXY3VMbVZvYktvbU96RWE0VUh3ZVJkSHpSa3czSnpnaEFKWDI5T1FvYUhxMW9aRnpSTll5Tnk5UkE2MTJQZ1p5ckwyRXRfSzMyWGZMTHBRbVFFdHM0YnJaRWZCdTBLYXdwbw?oc=5",
-    "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-31T08:38:00.704857+00:00"
-  },
-  {
-    "id": "e27200d52d907f24",
-    "title": "China, Its Economy Stumbling, Signals Only Cautious Support - The New York Times",
-    "title_zh": "",
-    "text": "China, Its Economy Stumbling, Signals Only Cautious Support The New York Times",
-    "zh": "",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TRmNOT1NtYjRsTW4xOWJ6X3dHMmpLYkp4QThERHMwTXpwT2FPVW5wWDg0dGE4VUI5WXBvR3pZSnRNSWFXT0t6eW15YkQwd1A0U19LOVhQZDYyLUNVU3J1OFZVWS1iTlVPaXZyOHdSSmtHNTZ1Yk9IaDJLZFY?oc=5",
-    "date": "Thu, 30 Jul 2026 07:00:00 GMT",
-    "fetched_at": "2026-12-31T08:38:01.619395+00:00"
   }
 ]
